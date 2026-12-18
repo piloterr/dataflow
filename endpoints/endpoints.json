@@ -1,0 +1,8271 @@
+{
+  "source": "the public Piloterr API reference",
+  "count": 388,
+  "items": [
+    {
+      "name": "About You Product",
+      "path": "/v2/aboutyou/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "aboutyou",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "About You Search",
+      "path": "/v2/aboutyou/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "aboutyou",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Action Product",
+      "path": "/v2/action/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "action",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Action Search",
+      "path": "/v2/action/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "action",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Aldi Product",
+      "path": "/v2/aldi/product",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "aldi",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Aldi Search",
+      "path": "/v2/aldi/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "aldi",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Alibaba Product",
+      "path": "/v2/alibaba/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "subdomain",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "alibaba",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Alibaba Search",
+      "path": "/v2/alibaba/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "subdomain",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "alibaba",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "AliExpress Product",
+      "path": "/v2/aliexpress/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "aliexpress",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "AliExpress Reviews",
+      "path": "/v2/aliexpress/product/reviews",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "aliexpress",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "AliExpress Search",
+      "path": "/v2/aliexpress/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "aliexpress",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "AliExpress Store Product",
+      "path": "/v2/aliexpress/store/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "sort",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "aliexpress",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Allegro Product",
+      "path": "/v2/allegro/product",
+      "credit_cost": 300,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "allegro",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Allegro Search",
+      "path": "/v2/allegro/search",
+      "credit_cost": 300,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "allegro",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Amazon Product",
+      "path": "/v2/amazon/product",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "domain",
+          "required": false
+        }
+      ],
+      "site": "amazon",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Amazon Product Offer",
+      "path": "/v2/amazon/product/offer",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "domain",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "amazon",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Amazon Search",
+      "path": "/v2/amazon/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "domain",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "amazon",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Apartments Property",
+      "path": "/v2/apartments/property",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "apartments",
+      "category": "Real estate",
+      "search_input": false
+    },
+    {
+      "name": "Apartments Search",
+      "path": "/v2/apartments/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "apartments",
+      "category": "Real estate",
+      "search_input": true
+    },
+    {
+      "name": "Argenprop Property",
+      "path": "/v2/argenprop/property",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "argenprop",
+      "category": "Real estate",
+      "search_input": false
+    },
+    {
+      "name": "Argenprop Search",
+      "path": "/v2/argenprop/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "operation",
+          "required": false
+        },
+        {
+          "name": "property_type",
+          "required": false
+        }
+      ],
+      "site": "argenprop",
+      "category": "Real estate",
+      "search_input": true
+    },
+    {
+      "name": "Argos Product",
+      "path": "/v2/argos/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "argos",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Argos Search",
+      "path": "/v2/argos/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "argos",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "arXiv Paper",
+      "path": "/v2/arxiv/paper",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "arxiv",
+      "category": "Research, news and public data",
+      "search_input": false
+    },
+    {
+      "name": "arXiv Search",
+      "path": "/v2/arxiv/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "arxiv",
+      "category": "Research, news and public data",
+      "search_input": true
+    },
+    {
+      "name": "Auchan Product",
+      "path": "/v2/auchan/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "auchan",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Auchan Search",
+      "path": "/v2/auchan/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "auchan",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Autodoc Product",
+      "path": "/v2/autodoc/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "autodoc",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Autodoc Product Related",
+      "path": "/v2/autodoc/product/related",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "maker_id",
+          "required": true
+        },
+        {
+          "name": "vehicle_type",
+          "required": true
+        },
+        {
+          "name": "maker_name",
+          "required": true
+        },
+        {
+          "name": "product_id",
+          "required": true
+        }
+      ],
+      "site": "autodoc",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Autodoc Search",
+      "path": "/v2/autodoc/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "domain",
+          "required": false
+        }
+      ],
+      "site": "autodoc",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Auto Europe Result",
+      "path": "/v2/autoeurope/result",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "offer_id",
+          "required": true
+        },
+        {
+          "name": "pickup",
+          "required": true
+        },
+        {
+          "name": "pickup_date",
+          "required": true
+        },
+        {
+          "name": "dropoff_date",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        },
+        {
+          "name": "dropoff",
+          "required": false
+        },
+        {
+          "name": "pickup_time",
+          "required": false
+        },
+        {
+          "name": "dropoff_time",
+          "required": false
+        },
+        {
+          "name": "driver_age",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "autoeurope",
+      "category": "Travel, events and food",
+      "search_input": false
+    },
+    {
+      "name": "Auto Europe Search",
+      "path": "/v2/autoeurope/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "pickup",
+          "required": true
+        },
+        {
+          "name": "pickup_date",
+          "required": true
+        },
+        {
+          "name": "dropoff_date",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        },
+        {
+          "name": "dropoff",
+          "required": false
+        },
+        {
+          "name": "pickup_time",
+          "required": false
+        },
+        {
+          "name": "dropoff_time",
+          "required": false
+        },
+        {
+          "name": "driver_age",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "autoeurope",
+      "category": "Travel, events and food",
+      "search_input": true
+    },
+    {
+      "name": "AutoScout24 Ad",
+      "path": "/v2/autoscout24/ad",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "autoscout24",
+      "category": "Classifieds, vehicles and auctions",
+      "search_input": false
+    },
+    {
+      "name": "AutoScout24 Search",
+      "path": "/v2/autoscout24/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "autoscout24",
+      "category": "Classifieds, vehicles and auctions",
+      "search_input": true
+    },
+    {
+      "name": "Autotrader Ad",
+      "path": "/v2/autotrader/ad",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "autotrader",
+      "category": "Classifieds, vehicles and auctions",
+      "search_input": false
+    },
+    {
+      "name": "Autotrader Search",
+      "path": "/v2/autotrader/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "autotrader",
+      "category": "Classifieds, vehicles and auctions",
+      "search_input": true
+    },
+    {
+      "name": "Best Buy Product",
+      "path": "/v2/bestbuy/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "bestbuy",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Best Buy Reviews",
+      "path": "/v2/bestbuy/product/reviews",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "bestbuy",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Best Buy Search",
+      "path": "/v2/bestbuy/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "sort",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "bestbuy",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "B&H Photo Video Product",
+      "path": "/v2/bhphotovideo/product",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "bhphotovideo",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "B&H Photo Video Search",
+      "path": "/v2/bhphotovideo/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "bhphotovideo",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Bing Search",
+      "path": "/v2/bing/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "num",
+          "required": false
+        },
+        {
+          "name": "location",
+          "required": false
+        },
+        {
+          "name": "lat",
+          "required": false
+        },
+        {
+          "name": "lon",
+          "required": false
+        },
+        {
+          "name": "mkt",
+          "required": false
+        },
+        {
+          "name": "cc",
+          "required": false
+        }
+      ],
+      "site": "bing",
+      "category": "Search engines and SERP",
+      "search_input": true
+    },
+    {
+      "name": "Bitiba Product",
+      "path": "/v2/bitiba/product",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "bitiba",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Bitiba Search",
+      "path": "/v2/bitiba/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "bitiba",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Bol Product",
+      "path": "/v2/bol/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "bol",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Bol Search",
+      "path": "/v2/bol/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "bol",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Boulanger Product",
+      "path": "/v2/boulanger/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "boulanger",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Boulanger Search",
+      "path": "/v2/boulanger/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "boulanger",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Brave Search",
+      "path": "/v2/brave/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "gl",
+          "required": false
+        },
+        {
+          "name": "hl",
+          "required": false
+        }
+      ],
+      "site": "brave",
+      "category": "Search engines and SERP",
+      "search_input": true
+    },
+    {
+      "name": "Brico Dépôt Product",
+      "path": "/v2/bricodepot/product",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "bricodepot",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Brico Dépôt Search",
+      "path": "/v2/bricodepot/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "bricodepot",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Bricorama Product",
+      "path": "/v2/bricorama/product",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "bricorama",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Bricorama Search",
+      "path": "/v2/bricorama/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "bricorama",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Carrefour Product",
+      "path": "/v2/carrefour/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "carrefour",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Carrefour Search",
+      "path": "/v2/carrefour/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "domain",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "carrefour",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Carrefour Suggest",
+      "path": "/v2/carrefour/suggest",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "carrefour",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Castorama Product",
+      "path": "/v2/castorama/product",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "castorama",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Castorama Search",
+      "path": "/v2/castorama/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "castorama",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Cdiscount Product",
+      "path": "/v2/cdiscount/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "cdiscount",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Cdiscount Product Offer",
+      "path": "/v2/cdiscount/product/offer",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "cdiscount",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Cdiscount Search",
+      "path": "/v2/cdiscount/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "cdiscount",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Centris Property",
+      "path": "/v2/centris/property",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "centris",
+      "category": "Real estate",
+      "search_input": false
+    },
+    {
+      "name": "Centris Search",
+      "path": "/v2/centris/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "language",
+          "required": false
+        }
+      ],
+      "site": "centris",
+      "category": "Real estate",
+      "search_input": true
+    },
+    {
+      "name": "Chewy Product",
+      "path": "/v2/chewy/product",
+      "credit_cost": 300,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "mode",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "chewy",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Chewy Search",
+      "path": "/v2/chewy/search",
+      "credit_cost": 300,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "mode",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "chewy",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "ClearedJobs Job",
+      "path": "/v2/clearedjobs/job",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "clearedjobs",
+      "category": "Jobs",
+      "search_input": false
+    },
+    {
+      "name": "ClearedJobs Search",
+      "path": "/v2/clearedjobs/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "clearedjobs",
+      "category": "Jobs",
+      "search_input": true
+    },
+    {
+      "name": "Coolblue Product",
+      "path": "/v2/coolblue/product",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        }
+      ],
+      "site": "coolblue",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Coolblue Search",
+      "path": "/v2/coolblue/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "region",
+          "required": false
+        }
+      ],
+      "site": "coolblue",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Copart Lot",
+      "path": "/v2/copart/lot",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "copart",
+      "category": "Classifieds, vehicles and auctions",
+      "search_input": false
+    },
+    {
+      "name": "Copart Search",
+      "path": "/v2/copart/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "copart",
+      "category": "Classifieds, vehicles and auctions",
+      "search_input": true
+    },
+    {
+      "name": "Costco Product",
+      "path": "/v2/costco/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "costco",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Costco Search",
+      "path": "/v2/costco/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "costco",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Crunchbase Company Info",
+      "path": "/v2/crunchbase/company/info",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": false
+        },
+        {
+          "name": "domain",
+          "required": false
+        }
+      ],
+      "site": "crunchbase",
+      "category": "Companies and firmographics",
+      "search_input": false
+    },
+    {
+      "name": "Crunchbase Event",
+      "path": "/v2/crunchbase/event",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "crunchbase",
+      "category": "Companies and firmographics",
+      "search_input": false
+    },
+    {
+      "name": "Crunchbase Funding Round",
+      "path": "/v2/crunchbase/funding_round",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "crunchbase",
+      "category": "Companies and firmographics",
+      "search_input": false
+    },
+    {
+      "name": "Crunchbase Funding Rounds",
+      "path": "/v2/crunchbase/funding_rounds",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "days_since_announcement",
+          "required": false
+        },
+        {
+          "name": "investment_type",
+          "required": false
+        },
+        {
+          "name": "investor_identifiers",
+          "required": false
+        },
+        {
+          "name": "funded_organization_identifier",
+          "required": false
+        }
+      ],
+      "site": "crunchbase",
+      "category": "Companies and firmographics",
+      "search_input": false
+    },
+    {
+      "name": "Crunchbase People Info",
+      "path": "/v2/crunchbase/people/info",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "crunchbase",
+      "category": "Companies and firmographics",
+      "search_input": false
+    },
+    {
+      "name": "Crunchbase Search",
+      "path": "/v2/crunchbase/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "crunchbase",
+      "category": "Companies and firmographics",
+      "search_input": true
+    },
+    {
+      "name": "Cultura Product",
+      "path": "/v2/cultura/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "cultura",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Cultura Search",
+      "path": "/v2/cultura/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "cultura",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Darty Product",
+      "path": "/v2/darty/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "darty",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Darty Search",
+      "path": "/v2/darty/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "darty",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Dataset Linkedin Company",
+      "path": "/v2/datasets/linkedin/company",
+      "credit_cost": 100,
+      "billing_mode": "per_row",
+      "params": [],
+      "site": "datasets",
+      "category": "Companies and firmographics",
+      "search_input": false
+    },
+    {
+      "name": "Decathlon Product",
+      "path": "/v2/decathlon/product",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "decathlon",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Decathlon Search",
+      "path": "/v2/decathlon/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "decathlon",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "DigiKey Product",
+      "path": "/v2/digikey/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "digikey",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "DigiKey Search",
+      "path": "/v2/digikey/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "digikey",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "DOAJ Article",
+      "path": "/v2/doaj/article",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "doaj",
+      "category": "Research, news and public data",
+      "search_input": false
+    },
+    {
+      "name": "DOAJ Journal",
+      "path": "/v2/doaj/journal",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "doaj",
+      "category": "Research, news and public data",
+      "search_input": false
+    },
+    {
+      "name": "DOAJ Search",
+      "path": "/v2/doaj/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "kind",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "doaj",
+      "category": "Research, news and public data",
+      "search_input": true
+    },
+    {
+      "name": "Domain DNSBL",
+      "path": "/v2/domain/dnsbl",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "domain",
+      "category": "Emails and domains",
+      "search_input": false
+    },
+    {
+      "name": "Domain Malicious",
+      "path": "/v2/domain/malicious",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "domain",
+      "category": "Emails and domains",
+      "search_input": false
+    },
+    {
+      "name": "Domain Whois",
+      "path": "/v2/domain/whois",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "domain",
+      "category": "Emails and domains",
+      "search_input": false
+    },
+    {
+      "name": "Domain.com.au Property",
+      "path": "/v2/domaincomau/property",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "domaincomau",
+      "category": "Real estate",
+      "search_input": false
+    },
+    {
+      "name": "Domain.com.au Search",
+      "path": "/v2/domaincomau/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "mode",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "domaincomau",
+      "category": "Real estate",
+      "search_input": true
+    },
+    {
+      "name": "DuckDuckGo Search",
+      "path": "/v2/duckduckgo/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "gl",
+          "required": false
+        },
+        {
+          "name": "hl",
+          "required": false
+        }
+      ],
+      "site": "duckduckgo",
+      "category": "Search engines and SERP",
+      "search_input": true
+    },
+    {
+      "name": "eBay Product",
+      "path": "/v2/ebay/product",
+      "credit_cost": 300,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "ebay",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "eBay Search",
+      "path": "/v2/ebay/search",
+      "credit_cost": 300,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "ebay",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "El Corte Inglés Product",
+      "path": "/v2/elcorteingles/product",
+      "credit_cost": 300,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "elcorteingles",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "El Corte Inglés Search",
+      "path": "/v2/elcorteingles/search",
+      "credit_cost": 300,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "elcorteingles",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "E.Leclerc Product",
+      "path": "/v2/eleclerc/product",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "store_id",
+          "required": false
+        }
+      ],
+      "site": "eleclerc",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "E.Leclerc Search",
+      "path": "/v2/eleclerc/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "store_id",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "eleclerc",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "E.Leclerc Suggest",
+      "path": "/v2/eleclerc/suggest",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "eleclerc",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Email Analyzes",
+      "path": "/v2/email/analyzes",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "email",
+      "category": "Emails and domains",
+      "search_input": false
+    },
+    {
+      "name": "Email Finder",
+      "path": "/v2/email/finder",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "company_domain",
+          "required": false
+        },
+        {
+          "name": "company_name",
+          "required": false
+        }
+      ],
+      "site": "email",
+      "category": "Emails and domains",
+      "search_input": false
+    },
+    {
+      "name": "Email Verify",
+      "path": "/v2/email/verify",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "email",
+      "category": "Emails and domains",
+      "search_input": false
+    },
+    {
+      "name": "Europages Company",
+      "path": "/v2/europages/company",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "domain",
+          "required": false
+        }
+      ],
+      "site": "europages",
+      "category": "Companies and firmographics",
+      "search_input": false
+    },
+    {
+      "name": "Europages Search",
+      "path": "/v2/europages/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "domain",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "europages",
+      "category": "Companies and firmographics",
+      "search_input": true
+    },
+    {
+      "name": "Eventbrite Event",
+      "path": "/v2/eventbrite/event",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "domain",
+          "required": false
+        }
+      ],
+      "site": "eventbrite",
+      "category": "Travel, events and food",
+      "search_input": false
+    },
+    {
+      "name": "Eventbrite Search",
+      "path": "/v2/eventbrite/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": false
+        },
+        {
+          "name": "domain",
+          "required": false
+        },
+        {
+          "name": "location",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "eventbrite",
+      "category": "Travel, events and food",
+      "search_input": true
+    },
+    {
+      "name": "Expedia Ad",
+      "path": "/v2/expedia/ad",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "expedia",
+      "category": "Travel, events and food",
+      "search_input": false
+    },
+    {
+      "name": "Expedia Flight",
+      "path": "/v2/expedia/flight",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "departure_date",
+          "required": false
+        },
+        {
+          "name": "return_date",
+          "required": false
+        },
+        {
+          "name": "adults",
+          "required": false
+        },
+        {
+          "name": "cabin_class",
+          "required": false
+        },
+        {
+          "name": "region",
+          "required": false
+        }
+      ],
+      "site": "expedia",
+      "category": "Travel, events and food",
+      "search_input": false
+    },
+    {
+      "name": "Expedia Search",
+      "path": "/v2/expedia/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "expedia",
+      "category": "Travel, events and food",
+      "search_input": true
+    },
+    {
+      "name": "Fashionphile Product",
+      "path": "/v2/fashionphile/product",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "fashionphile",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Fashionphile Search",
+      "path": "/v2/fashionphile/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "fashionphile",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Chewy Products Finder",
+      "path": "/v2/finder/chewy-products",
+      "credit_cost": null,
+      "billing_mode": null,
+      "params": [
+        {
+          "name": "search",
+          "required": false
+        },
+        {
+          "name": "query",
+          "required": false
+        },
+        {
+          "name": "id",
+          "required": false
+        },
+        {
+          "name": "domain",
+          "required": false
+        },
+        {
+          "name": "filter",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "required": false
+        },
+        {
+          "name": "offset",
+          "required": false
+        },
+        {
+          "name": "sort",
+          "required": false
+        },
+        {
+          "name": "fields",
+          "required": false
+        },
+        {
+          "name": "count",
+          "required": false
+        }
+      ],
+      "site": "finder",
+      "category": "Lookup tables (finders)",
+      "search_input": false
+    },
+    {
+      "name": "Eleclerc Stores Finder",
+      "path": "/v2/finder/eleclerc-stores",
+      "credit_cost": null,
+      "billing_mode": null,
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "finder",
+      "category": "Lookup tables (finders)",
+      "search_input": false
+    },
+    {
+      "name": "Google Countries Finder",
+      "path": "/v2/finder/google-countries",
+      "credit_cost": null,
+      "billing_mode": null,
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "finder",
+      "category": "Lookup tables (finders)",
+      "search_input": false
+    },
+    {
+      "name": "Google Languages Finder",
+      "path": "/v2/finder/google-languages",
+      "credit_cost": null,
+      "billing_mode": null,
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "finder",
+      "category": "Lookup tables (finders)",
+      "search_input": false
+    },
+    {
+      "name": "Google Locations Finder",
+      "path": "/v2/finder/google-locations",
+      "credit_cost": null,
+      "billing_mode": null,
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "finder",
+      "category": "Lookup tables (finders)",
+      "search_input": false
+    },
+    {
+      "name": "Leroy Merlin Products Finder",
+      "path": "/v2/finder/leroymerlin-products",
+      "credit_cost": null,
+      "billing_mode": null,
+      "params": [
+        {
+          "name": "search",
+          "required": false
+        },
+        {
+          "name": "query",
+          "required": false
+        },
+        {
+          "name": "id",
+          "required": false
+        },
+        {
+          "name": "domain",
+          "required": false
+        },
+        {
+          "name": "filter",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "required": false
+        },
+        {
+          "name": "offset",
+          "required": false
+        },
+        {
+          "name": "sort",
+          "required": false
+        },
+        {
+          "name": "fields",
+          "required": false
+        },
+        {
+          "name": "count",
+          "required": false
+        }
+      ],
+      "site": "finder",
+      "category": "Lookup tables (finders)",
+      "search_input": false
+    },
+    {
+      "name": "Leroy Merlin Stores Finder",
+      "path": "/v2/finder/leroymerlin-stores",
+      "credit_cost": null,
+      "billing_mode": null,
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "finder",
+      "category": "Lookup tables (finders)",
+      "search_input": false
+    },
+    {
+      "name": "LinkedIn Industries Finder",
+      "path": "/v2/finder/linkedin-industries",
+      "credit_cost": null,
+      "billing_mode": null,
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "finder",
+      "category": "Lookup tables (finders)",
+      "search_input": false
+    },
+    {
+      "name": "Mr.Bricolage Stores Finder",
+      "path": "/v2/finder/mrbricolage-stores",
+      "credit_cost": null,
+      "billing_mode": null,
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "finder",
+      "category": "Lookup tables (finders)",
+      "search_input": false
+    },
+    {
+      "name": "Fiverr Profile Info",
+      "path": "/v2/fiverr/profile/info",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "fiverr",
+      "category": "People and social",
+      "search_input": false
+    },
+    {
+      "name": "Fiverr Search",
+      "path": "/v2/fiverr/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "fiverr",
+      "category": "People and social",
+      "search_input": true
+    },
+    {
+      "name": "Fnac Product",
+      "path": "/v2/fnac/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "fnac",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Fnac Search",
+      "path": "/v2/fnac/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "fnac",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Fotocasa Property Ad",
+      "path": "/v2/fotocasa/ad",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "fotocasa",
+      "category": "Real estate",
+      "search_input": false
+    },
+    {
+      "name": "Fotocasa Property Search",
+      "path": "/v2/fotocasa/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "operation",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "fotocasa",
+      "category": "Real estate",
+      "search_input": true
+    },
+    {
+      "name": "Franchise Direct Franchise",
+      "path": "/v2/franchisedirect/franchise",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "franchisedirect",
+      "category": "Companies and firmographics",
+      "search_input": false
+    },
+    {
+      "name": "Franchise Direct Search",
+      "path": "/v2/franchisedirect/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "franchisedirect",
+      "category": "Companies and firmographics",
+      "search_input": true
+    },
+    {
+      "name": "Fressnapf Product",
+      "path": "/v2/fressnapf/product",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "fressnapf",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Fressnapf Search",
+      "path": "/v2/fressnapf/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "fressnapf",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Funda Property",
+      "path": "/v2/funda/property",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "funda",
+      "category": "Real estate",
+      "search_input": false
+    },
+    {
+      "name": "Funda Search",
+      "path": "/v2/funda/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "offering",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "funda",
+      "category": "Real estate",
+      "search_input": true
+    },
+    {
+      "name": "G2 Product Info",
+      "path": "/v2/g2/product/info",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "nps_score",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "g2",
+      "category": "Companies and firmographics",
+      "search_input": false
+    },
+    {
+      "name": "GitHub User Info",
+      "path": "/v2/github/user/info",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "github",
+      "category": "People and social",
+      "search_input": false
+    },
+    {
+      "name": "Glassdoor Company Info",
+      "path": "/v2/glassdoor/company/info",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "domain",
+          "required": false
+        }
+      ],
+      "site": "glassdoor",
+      "category": "Companies and firmographics",
+      "search_input": false
+    },
+    {
+      "name": "Glassdoor Company Search",
+      "path": "/v2/glassdoor/company/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "domain",
+          "required": false
+        }
+      ],
+      "site": "glassdoor",
+      "category": "Companies and firmographics",
+      "search_input": true
+    },
+    {
+      "name": "Glassdoor Job Info",
+      "path": "/v2/glassdoor/job/info",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "domain",
+          "required": false
+        }
+      ],
+      "site": "glassdoor",
+      "category": "Companies and firmographics",
+      "search_input": false
+    },
+    {
+      "name": "Glassdoor Job Search",
+      "path": "/v2/glassdoor/job/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "domain",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "sort_by",
+          "required": false
+        },
+        {
+          "name": "remote",
+          "required": false
+        }
+      ],
+      "site": "glassdoor",
+      "category": "Companies and firmographics",
+      "search_input": true
+    },
+    {
+      "name": "Goodreads Book",
+      "path": "/v2/goodreads/book",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "goodreads",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Goodreads Search",
+      "path": "/v2/goodreads/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "goodreads",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Google Images",
+      "path": "/v2/google/images",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "google_domain",
+          "required": false
+        },
+        {
+          "name": "gl",
+          "required": false
+        },
+        {
+          "name": "hl",
+          "required": false
+        },
+        {
+          "name": "cr",
+          "required": false
+        },
+        {
+          "name": "lr",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "safe",
+          "required": false
+        }
+      ],
+      "site": "google",
+      "category": "Search engines and SERP",
+      "search_input": false
+    },
+    {
+      "name": "Google Jobs",
+      "path": "/v2/google/jobs",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "google",
+      "category": "Search engines and SERP",
+      "search_input": false
+    },
+    {
+      "name": "Google Maps",
+      "path": "/v2/google/maps",
+      "credit_cost": 300,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "google",
+      "category": "Search engines and SERP",
+      "search_input": false
+    },
+    {
+      "name": "Google News",
+      "path": "/v2/google/news",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "location",
+          "required": false
+        },
+        {
+          "name": "uule",
+          "required": false
+        },
+        {
+          "name": "google_domain",
+          "required": false
+        },
+        {
+          "name": "gl",
+          "required": false
+        },
+        {
+          "name": "hl",
+          "required": false
+        },
+        {
+          "name": "cr",
+          "required": false
+        },
+        {
+          "name": "lr",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "num",
+          "required": false
+        }
+      ],
+      "site": "google",
+      "category": "Search engines and SERP",
+      "search_input": false
+    },
+    {
+      "name": "Google Search",
+      "path": "/v2/google/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "tbs",
+          "required": false
+        },
+        {
+          "name": "location",
+          "required": false
+        },
+        {
+          "name": "uule",
+          "required": false
+        },
+        {
+          "name": "google_domain",
+          "required": false
+        },
+        {
+          "name": "gl",
+          "required": false
+        },
+        {
+          "name": "hl",
+          "required": false
+        },
+        {
+          "name": "cr",
+          "required": false
+        },
+        {
+          "name": "lr",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "num",
+          "required": false
+        },
+        {
+          "name": "safe",
+          "required": false
+        }
+      ],
+      "site": "google",
+      "category": "Search engines and SERP",
+      "search_input": true
+    },
+    {
+      "name": "Google AI Mode",
+      "path": "/v2/google/search/ai",
+      "credit_cost": 300,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "location",
+          "required": false
+        },
+        {
+          "name": "uule",
+          "required": false
+        },
+        {
+          "name": "google_domain",
+          "required": false
+        },
+        {
+          "name": "gl",
+          "required": false
+        },
+        {
+          "name": "hl",
+          "required": false
+        },
+        {
+          "name": "cr",
+          "required": false
+        },
+        {
+          "name": "lr",
+          "required": false
+        }
+      ],
+      "site": "google",
+      "category": "Search engines and SERP",
+      "search_input": false
+    },
+    {
+      "name": "Google Search Autocomplete",
+      "path": "/v2/google/search/autocomplete",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "cp",
+          "required": false
+        },
+        {
+          "name": "google_domain",
+          "required": false
+        },
+        {
+          "name": "gl",
+          "required": false
+        },
+        {
+          "name": "hl",
+          "required": false
+        },
+        {
+          "name": "cr",
+          "required": false
+        },
+        {
+          "name": "lr",
+          "required": false
+        }
+      ],
+      "site": "google",
+      "category": "Search engines and SERP",
+      "search_input": false
+    },
+    {
+      "name": "Google Shopping",
+      "path": "/v2/google/shopping",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "location",
+          "required": false
+        },
+        {
+          "name": "uule",
+          "required": false
+        },
+        {
+          "name": "google_domain",
+          "required": false
+        },
+        {
+          "name": "gl",
+          "required": false
+        },
+        {
+          "name": "hl",
+          "required": false
+        },
+        {
+          "name": "cr",
+          "required": false
+        },
+        {
+          "name": "lr",
+          "required": false
+        },
+        {
+          "name": "safe",
+          "required": false
+        }
+      ],
+      "site": "google",
+      "category": "Search engines and SERP",
+      "search_input": false
+    },
+    {
+      "name": "Google Videos",
+      "path": "/v2/google/videos",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "location",
+          "required": false
+        },
+        {
+          "name": "uule",
+          "required": false
+        },
+        {
+          "name": "google_domain",
+          "required": false
+        },
+        {
+          "name": "gl",
+          "required": false
+        },
+        {
+          "name": "hl",
+          "required": false
+        },
+        {
+          "name": "cr",
+          "required": false
+        },
+        {
+          "name": "lr",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "num",
+          "required": false
+        },
+        {
+          "name": "safe",
+          "required": false
+        }
+      ],
+      "site": "google",
+      "category": "Search engines and SERP",
+      "search_input": false
+    },
+    {
+      "name": "Google Ads Transparency Ad",
+      "path": "/v2/googleadstransparency/ad",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        }
+      ],
+      "site": "googleadstransparency",
+      "category": "Ads and marketing intelligence",
+      "search_input": false
+    },
+    {
+      "name": "Google Ads Transparency Search",
+      "path": "/v2/googleadstransparency/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        },
+        {
+          "name": "domain",
+          "required": false
+        },
+        {
+          "name": "advertiser_id",
+          "required": false
+        },
+        {
+          "name": "format",
+          "required": false
+        },
+        {
+          "name": "platform",
+          "required": false
+        },
+        {
+          "name": "preset_date",
+          "required": false
+        },
+        {
+          "name": "start_date",
+          "required": false
+        },
+        {
+          "name": "end_date",
+          "required": false
+        },
+        {
+          "name": "topic",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "per_page",
+          "required": false
+        },
+        {
+          "name": "cursor",
+          "required": false
+        }
+      ],
+      "site": "googleadstransparency",
+      "category": "Ads and marketing intelligence",
+      "search_input": true
+    },
+    {
+      "name": "Grainger Product",
+      "path": "/v2/grainger/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "grainger",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Grainger Search",
+      "path": "/v2/grainger/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "grainger",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Greenhouse Job",
+      "path": "/v2/greenhouse/job",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "greenhouse",
+      "category": "Jobs",
+      "search_input": false
+    },
+    {
+      "name": "Greenhouse Search",
+      "path": "/v2/greenhouse/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "keyword",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "greenhouse",
+      "category": "Jobs",
+      "search_input": true
+    },
+    {
+      "name": "GSA eLibrary Contract",
+      "path": "/v2/gsaelibrary/contract",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "gsaelibrary",
+      "category": "Research, news and public data",
+      "search_input": false
+    },
+    {
+      "name": "GSA eLibrary Search",
+      "path": "/v2/gsaelibrary/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "gsaelibrary",
+      "category": "Research, news and public data",
+      "search_input": true
+    },
+    {
+      "name": "Homestra Ad",
+      "path": "/v2/homestra/ad",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "homestra",
+      "category": "Real estate",
+      "search_input": false
+    },
+    {
+      "name": "Homestra Search",
+      "path": "/v2/homestra/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "homestra",
+      "category": "Real estate",
+      "search_input": true
+    },
+    {
+      "name": "Hugging Face Model",
+      "path": "/v2/huggingface/model",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "huggingface",
+      "category": "Research, news and public data",
+      "search_input": false
+    },
+    {
+      "name": "Hugging Face Search",
+      "path": "/v2/huggingface/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "huggingface",
+      "category": "Research, news and public data",
+      "search_input": true
+    },
+    {
+      "name": "Idealista Property",
+      "path": "/v2/idealista/property",
+      "credit_cost": 300,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "idealista",
+      "category": "Real estate",
+      "search_input": false
+    },
+    {
+      "name": "Idealista Provinces",
+      "path": "/v2/idealista/provinces",
+      "credit_cost": 300,
+      "billing_mode": "per_call",
+      "params": [],
+      "site": "idealista",
+      "category": "Real estate",
+      "search_input": false
+    },
+    {
+      "name": "Idealista Search",
+      "path": "/v2/idealista/search",
+      "credit_cost": 300,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "idealista",
+      "category": "Real estate",
+      "search_input": true
+    },
+    {
+      "name": "Idealo Product",
+      "path": "/v2/idealo/product",
+      "credit_cost": 300,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "country",
+          "required": false
+        }
+      ],
+      "site": "idealo",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Idealo Search",
+      "path": "/v2/idealo/search",
+      "credit_cost": 300,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "country",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "idealo",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "IKEA Product",
+      "path": "/v2/ikea/product",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "ikea",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "IKEA Search",
+      "path": "/v2/ikea/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "ikea",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "ImmobilienScout24 Property",
+      "path": "/v2/immobilienscout24/property",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "immobilienscout24",
+      "category": "Real estate",
+      "search_input": false
+    },
+    {
+      "name": "ImmobilienScout24 Search",
+      "path": "/v2/immobilienscout24/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "real_estate_type",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "immobilienscout24",
+      "category": "Real estate",
+      "search_input": true
+    },
+    {
+      "name": "ImmoScout24 Switzerland Search",
+      "path": "/v2/immoscout24ch/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "offer_type",
+          "required": false
+        },
+        {
+          "name": "property_type",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "immoscout24ch",
+      "category": "Real estate",
+      "search_input": true
+    },
+    {
+      "name": "Immowelt Property",
+      "path": "/v2/immowelt/property",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "immowelt",
+      "category": "Real estate",
+      "search_input": false
+    },
+    {
+      "name": "Immowelt Search",
+      "path": "/v2/immowelt/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "immowelt",
+      "category": "Real estate",
+      "search_input": true
+    },
+    {
+      "name": "ImoveisWeb Property",
+      "path": "/v2/imoveisweb/property",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "imoveisweb",
+      "category": "Real estate",
+      "search_input": false
+    },
+    {
+      "name": "ImoveisWeb Search",
+      "path": "/v2/imoveisweb/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "property_type",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "imoveisweb",
+      "category": "Real estate",
+      "search_input": true
+    },
+    {
+      "name": "Indeed Company Info",
+      "path": "/v2/indeed/company/info",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "indeed",
+      "category": "Jobs",
+      "search_input": false
+    },
+    {
+      "name": "Indeed Company Search",
+      "path": "/v2/indeed/company/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "indeed",
+      "category": "Jobs",
+      "search_input": true
+    },
+    {
+      "name": "Indeed Job Info",
+      "path": "/v2/indeed/job/info",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "indeed",
+      "category": "Jobs",
+      "search_input": false
+    },
+    {
+      "name": "Indeed Job Salary",
+      "path": "/v2/indeed/job/salary",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "indeed",
+      "category": "Jobs",
+      "search_input": false
+    },
+    {
+      "name": "Indeed Job Search",
+      "path": "/v2/indeed/job/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "indeed",
+      "category": "Jobs",
+      "search_input": true
+    },
+    {
+      "name": "Inet Product",
+      "path": "/v2/inet/product",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "inet",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Inet Search",
+      "path": "/v2/inet/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "inet",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Instagram Post Info",
+      "path": "/v2/instagram/post/info",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "instagram",
+      "category": "People and social",
+      "search_input": false
+    },
+    {
+      "name": "Instagram User Info",
+      "path": "/v2/instagram/user/info",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "instagram",
+      "category": "People and social",
+      "search_input": false
+    },
+    {
+      "name": "Intermarché Product",
+      "path": "/v2/intermarche/product",
+      "credit_cost": 300,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "shop_id",
+          "required": true
+        }
+      ],
+      "site": "intermarche",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Intermarché Search",
+      "path": "/v2/intermarche/search",
+      "credit_cost": 300,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "shop_id",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "intermarche",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Intersport Product",
+      "path": "/v2/intersport/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "intersport",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Intersport Search",
+      "path": "/v2/intersport/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "intersport",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "JamesEdition Property",
+      "path": "/v2/jamesedition/property",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "jamesedition",
+      "category": "Real estate",
+      "search_input": false
+    },
+    {
+      "name": "JamesEdition Search",
+      "path": "/v2/jamesedition/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "jamesedition",
+      "category": "Real estate",
+      "search_input": true
+    },
+    {
+      "name": "Kick User Info",
+      "path": "/v2/kick/user/info",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "kick",
+      "category": "People and social",
+      "search_input": false
+    },
+    {
+      "name": "Kijiji Ad",
+      "path": "/v2/kijiji/ad",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "language",
+          "required": false
+        }
+      ],
+      "site": "kijiji",
+      "category": "Classifieds, vehicles and auctions",
+      "search_input": false
+    },
+    {
+      "name": "Kijiji Search",
+      "path": "/v2/kijiji/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "language",
+          "required": false
+        }
+      ],
+      "site": "kijiji",
+      "category": "Classifieds, vehicles and auctions",
+      "search_input": true
+    },
+    {
+      "name": "Kroger Product",
+      "path": "/v2/kroger/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "location_id",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "kroger",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Kroger Search",
+      "path": "/v2/kroger/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "location_id",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "kroger",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Lamudi Ad",
+      "path": "/v2/lamudi/ad",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "lamudi",
+      "category": "Real estate",
+      "search_input": false
+    },
+    {
+      "name": "Lamudi Search",
+      "path": "/v2/lamudi/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": false
+        },
+        {
+          "name": "location",
+          "required": false
+        },
+        {
+          "name": "operation",
+          "required": false
+        },
+        {
+          "name": "property_type",
+          "required": false
+        },
+        {
+          "name": "min_price",
+          "required": false
+        },
+        {
+          "name": "max_price",
+          "required": false
+        },
+        {
+          "name": "min_bedrooms",
+          "required": false
+        },
+        {
+          "name": "max_bedrooms",
+          "required": false
+        },
+        {
+          "name": "min_bathrooms",
+          "required": false
+        },
+        {
+          "name": "min_area",
+          "required": false
+        },
+        {
+          "name": "max_area",
+          "required": false
+        },
+        {
+          "name": "sort",
+          "required": false
+        }
+      ],
+      "site": "lamudi",
+      "category": "Real estate",
+      "search_input": true
+    },
+    {
+      "name": "Leboncoin Ad",
+      "path": "/v2/leboncoin/ad",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "leboncoin",
+      "category": "Classifieds, vehicles and auctions",
+      "search_input": false
+    },
+    {
+      "name": "Leboncoin Search",
+      "path": "/v2/leboncoin/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "leboncoin",
+      "category": "Classifieds, vehicles and auctions",
+      "search_input": true
+    },
+    {
+      "name": "Leboncoin Search API",
+      "path": "/v2/leboncoin/search_api",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [],
+      "site": "leboncoin",
+      "category": "Classifieds, vehicles and auctions",
+      "search_input": false
+    },
+    {
+      "name": "Lenovo Product",
+      "path": "/v2/lenovo/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "lenovo",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Lenovo Search",
+      "path": "/v2/lenovo/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "locale",
+          "required": false
+        }
+      ],
+      "site": "lenovo",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Leroy Merlin Product",
+      "path": "/v2/leroymerlin/product",
+      "credit_cost": 300,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        },
+        {
+          "name": "store_id",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "leroymerlin",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Leroy Merlin Search",
+      "path": "/v2/leroymerlin/search",
+      "credit_cost": 300,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "store_id",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "leroymerlin",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Lidl Product",
+      "path": "/v2/lidl/product",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "lidl",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Lidl Search",
+      "path": "/v2/lidl/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "lidl",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "LinkedIn Company Info",
+      "path": "/v2/linkedin/company/info",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": false
+        },
+        {
+          "name": "domain",
+          "required": false
+        }
+      ],
+      "site": "linkedin",
+      "category": "People and social",
+      "search_input": false
+    },
+    {
+      "name": "LinkedIn Job Count",
+      "path": "/v2/linkedin/job/count",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "keyword",
+          "required": false
+        },
+        {
+          "name": "experience_level",
+          "required": false
+        },
+        {
+          "name": "job_type",
+          "required": false
+        },
+        {
+          "name": "when",
+          "required": false
+        },
+        {
+          "name": "flexibility",
+          "required": false
+        },
+        {
+          "name": "distance",
+          "required": false
+        },
+        {
+          "name": "geo_id",
+          "required": false
+        },
+        {
+          "name": "company_id",
+          "required": false
+        }
+      ],
+      "site": "linkedin",
+      "category": "People and social",
+      "search_input": false
+    },
+    {
+      "name": "LinkedIn Job Info",
+      "path": "/v2/linkedin/job/info",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "linkedin",
+      "category": "People and social",
+      "search_input": false
+    },
+    {
+      "name": "LinkedIn Job Search",
+      "path": "/v2/linkedin/job/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "keyword",
+          "required": false
+        },
+        {
+          "name": "experience_level",
+          "required": false
+        },
+        {
+          "name": "job_type",
+          "required": false
+        },
+        {
+          "name": "when",
+          "required": false
+        },
+        {
+          "name": "flexibility",
+          "required": false
+        },
+        {
+          "name": "distance",
+          "required": false
+        },
+        {
+          "name": "geo_id",
+          "required": false
+        },
+        {
+          "name": "company_id",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "linkedin",
+      "category": "People and social",
+      "search_input": true
+    },
+    {
+      "name": "LinkedIn Job Suggest",
+      "path": "/v2/linkedin/job/suggest",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "location",
+          "required": false
+        }
+      ],
+      "site": "linkedin",
+      "category": "People and social",
+      "search_input": false
+    },
+    {
+      "name": "LinkedIn Post Info",
+      "path": "/v2/linkedin/post/info",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "linkedin",
+      "category": "People and social",
+      "search_input": false
+    },
+    {
+      "name": "LinkedIn Product Info",
+      "path": "/v2/linkedin/product/info",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "linkedin",
+      "category": "People and social",
+      "search_input": false
+    },
+    {
+      "name": "LinkedIn Profile Info",
+      "path": "/v2/linkedin/profile/info",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "linkedin",
+      "category": "People and social",
+      "search_input": false
+    },
+    {
+      "name": "LinkedIn Ad Library Ad",
+      "path": "/v2/linkedinadlibrary/ad",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "linkedinadlibrary",
+      "category": "Ads and marketing intelligence",
+      "search_input": false
+    },
+    {
+      "name": "LinkedIn Ad Library Search",
+      "path": "/v2/linkedinadlibrary/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": false
+        },
+        {
+          "name": "account_owner",
+          "required": false
+        },
+        {
+          "name": "keyword",
+          "required": false
+        },
+        {
+          "name": "countries",
+          "required": false
+        },
+        {
+          "name": "date_option",
+          "required": false
+        },
+        {
+          "name": "start_date",
+          "required": false
+        },
+        {
+          "name": "end_date",
+          "required": false
+        },
+        {
+          "name": "cursor",
+          "required": false
+        }
+      ],
+      "site": "linkedinadlibrary",
+      "category": "Ads and marketing intelligence",
+      "search_input": true
+    },
+    {
+      "name": "LoopNet Property",
+      "path": "/v2/loopnet/property",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "loopnet",
+      "category": "Real estate",
+      "search_input": false
+    },
+    {
+      "name": "LoopNet Search",
+      "path": "/v2/loopnet/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "loopnet",
+      "category": "Real estate",
+      "search_input": true
+    },
+    {
+      "name": "Maersk Tracking",
+      "path": "/v2/maersk/tracking",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "maersk",
+      "category": "Logistics",
+      "search_input": false
+    },
+    {
+      "name": "ManoMano Product",
+      "path": "/v2/manomano/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "manomano",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "ManoMano Product Offer",
+      "path": "/v2/manomano/product/offer",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        }
+      ],
+      "site": "manomano",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "ManoMano Search",
+      "path": "/v2/manomano/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "manomano",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Mascus Ad",
+      "path": "/v2/mascus/ad",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "mascus",
+      "category": "Classifieds, vehicles and auctions",
+      "search_input": false
+    },
+    {
+      "name": "Mascus Search",
+      "path": "/v2/mascus/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "mascus",
+      "category": "Classifieds, vehicles and auctions",
+      "search_input": true
+    },
+    {
+      "name": "MediaMarkt Product",
+      "path": "/v2/mediamarkt/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "mediamarkt",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "MediaMarkt Search",
+      "path": "/v2/mediamarkt/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "mediamarkt",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Micromania Product",
+      "path": "/v2/micromania/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "micromania",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Micromania Search",
+      "path": "/v2/micromania/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "micromania",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Mobile Ad",
+      "path": "/v2/mobile/ad",
+      "credit_cost": 300,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "locale",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "mobile",
+      "category": "Classifieds, vehicles and auctions",
+      "search_input": false
+    },
+    {
+      "name": "Mobile Search",
+      "path": "/v2/mobile/search",
+      "credit_cost": 300,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "locale",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "mobile",
+      "category": "Classifieds, vehicles and auctions",
+      "search_input": true
+    },
+    {
+      "name": "Morele Product",
+      "path": "/v2/morele/product",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "morele",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Morele Search",
+      "path": "/v2/morele/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "morele",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Mr.Bricolage Suggest",
+      "path": "/v2/mrbricolage/suggest",
+      "credit_cost": 300,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "mrbricolage",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Newegg Product",
+      "path": "/v2/newegg/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "newegg",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Newegg Search",
+      "path": "/v2/newegg/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "newegg",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "North Data Company",
+      "path": "/v2/northdata/company",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "countries",
+          "required": false
+        },
+        {
+          "name": "domain",
+          "required": false
+        }
+      ],
+      "site": "northdata",
+      "category": "Companies and firmographics",
+      "search_input": false
+    },
+    {
+      "name": "North Data Search",
+      "path": "/v2/northdata/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "countries",
+          "required": false
+        },
+        {
+          "name": "domain",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "northdata",
+      "category": "Companies and firmographics",
+      "search_input": true
+    },
+    {
+      "name": "NPI Provider",
+      "path": "/v2/npi/provider",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "npi",
+      "category": "People and social",
+      "search_input": false
+    },
+    {
+      "name": "NPI Search",
+      "path": "/v2/npi/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": false
+        },
+        {
+          "name": "first_name",
+          "required": false
+        },
+        {
+          "name": "last_name",
+          "required": false
+        },
+        {
+          "name": "organization_name",
+          "required": false
+        },
+        {
+          "name": "city",
+          "required": false
+        },
+        {
+          "name": "state",
+          "required": false
+        },
+        {
+          "name": "postal_code",
+          "required": false
+        },
+        {
+          "name": "taxonomy",
+          "required": false
+        },
+        {
+          "name": "enumeration_type",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "required": false
+        }
+      ],
+      "site": "npi",
+      "category": "People and social",
+      "search_input": true
+    },
+    {
+      "name": "Oceanio Search",
+      "path": "/v2/oceanio/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "oceanio",
+      "category": "Logistics",
+      "search_input": true
+    },
+    {
+      "name": "OLX Ad",
+      "path": "/v2/olx/ad",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "olx",
+      "category": "Classifieds, vehicles and auctions",
+      "search_input": false
+    },
+    {
+      "name": "OLX Product",
+      "path": "/v2/olx/product",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "olx",
+      "category": "Classifieds, vehicles and auctions",
+      "search_input": false
+    },
+    {
+      "name": "OLX Search",
+      "path": "/v2/olx/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "category",
+          "required": false
+        },
+        {
+          "name": "state",
+          "required": false
+        },
+        {
+          "name": "city",
+          "required": false
+        },
+        {
+          "name": "min_price",
+          "required": false
+        },
+        {
+          "name": "max_price",
+          "required": false
+        },
+        {
+          "name": "seller_type",
+          "required": false
+        },
+        {
+          "name": "sort",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "olx",
+      "category": "Classifieds, vehicles and auctions",
+      "search_input": true
+    },
+    {
+      "name": "Oscaro Product",
+      "path": "/v2/oscaro/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "oscaro",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Oscaro Search",
+      "path": "/v2/oscaro/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "oscaro",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Ovoko Ad",
+      "path": "/v2/ovoko/ad",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "ovoko",
+      "category": "Classifieds, vehicles and auctions",
+      "search_input": false
+    },
+    {
+      "name": "Ovoko Search",
+      "path": "/v2/ovoko/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "ovoko",
+      "category": "Classifieds, vehicles and auctions",
+      "search_input": true
+    },
+    {
+      "name": "Owler Company Info",
+      "path": "/v2/owler/company/info",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "owler",
+      "category": "Companies and firmographics",
+      "search_input": false
+    },
+    {
+      "name": "Owler Search",
+      "path": "/v2/owler/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "owler",
+      "category": "Companies and firmographics",
+      "search_input": true
+    },
+    {
+      "name": "PagesJaunes Page Info",
+      "path": "/v2/pagesjaunes/page/info",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "pagesjaunes",
+      "category": "Companies and firmographics",
+      "search_input": false
+    },
+    {
+      "name": "PagesJaunes Search",
+      "path": "/v2/pagesjaunes/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "pagesjaunes",
+      "category": "Companies and firmographics",
+      "search_input": true
+    },
+    {
+      "name": "Patreon Profile Info",
+      "path": "/v2/patreon/profile/info",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "patreon",
+      "category": "People and social",
+      "search_input": false
+    },
+    {
+      "name": "Patreon Search",
+      "path": "/v2/patreon/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "patreon",
+      "category": "People and social",
+      "search_input": true
+    },
+    {
+      "name": "PetSmart Product",
+      "path": "/v2/petsmart/product",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "petsmart",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "PetSmart Search",
+      "path": "/v2/petsmart/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "petsmart",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Picard Product",
+      "path": "/v2/picard/product",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "picard",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Picard Search",
+      "path": "/v2/picard/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "picard",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Pinterest User Info",
+      "path": "/v2/pinterest/user/info",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "pinterest",
+      "category": "People and social",
+      "search_input": false
+    },
+    {
+      "name": "PitchBook Company Info",
+      "path": "/v2/pitchbook/company/info",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "pitchbook",
+      "category": "Companies and firmographics",
+      "search_input": false
+    },
+    {
+      "name": "PitchBook Search",
+      "path": "/v2/pitchbook/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "pitchbook",
+      "category": "Companies and firmographics",
+      "search_input": true
+    },
+    {
+      "name": "Point.P Product",
+      "path": "/v2/pointp/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "pointp",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Point.P Search",
+      "path": "/v2/pointp/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "pointp",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "PR Newswire Article",
+      "path": "/v2/prnewswire/article",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "prnewswire",
+      "category": "Research, news and public data",
+      "search_input": false
+    },
+    {
+      "name": "PR Newswire Search",
+      "path": "/v2/prnewswire/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "prnewswire",
+      "category": "Research, news and public data",
+      "search_input": true
+    },
+    {
+      "name": "ProductHunt Product Info",
+      "path": "/v2/producthunt/product/info",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "producthunt",
+      "category": "Companies and firmographics",
+      "search_input": false
+    },
+    {
+      "name": "Proshop Product",
+      "path": "/v2/proshop/product",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "proshop",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Proshop Search",
+      "path": "/v2/proshop/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "proshop",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Rappi Product",
+      "path": "/v2/rappi/product",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "rappi",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Rappi Search",
+      "path": "/v2/rappi/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "rappi",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Rate My Professors Professor",
+      "path": "/v2/ratemyprofessors/professor",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "ratemyprofessors",
+      "category": "People and social",
+      "search_input": false
+    },
+    {
+      "name": "Rate My Professors Search",
+      "path": "/v2/ratemyprofessors/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "ratemyprofessors",
+      "category": "People and social",
+      "search_input": true
+    },
+    {
+      "name": "realestate.com.au Search",
+      "path": "/v2/realestatecomau/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "channel",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "realestatecomau",
+      "category": "Real estate",
+      "search_input": true
+    },
+    {
+      "name": "Realtor Property",
+      "path": "/v2/realtor/property",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "realtor",
+      "category": "Real estate",
+      "search_input": false
+    },
+    {
+      "name": "Realtor Search",
+      "path": "/v2/realtor/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "realtor",
+      "category": "Real estate",
+      "search_input": true
+    },
+    {
+      "name": "Redfin Property",
+      "path": "/v2/redfin/property",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "region_id",
+          "required": false
+        },
+        {
+          "name": "region_type",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "redfin",
+      "category": "Real estate",
+      "search_input": false
+    },
+    {
+      "name": "Redfin Search",
+      "path": "/v2/redfin/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "redfin",
+      "category": "Real estate",
+      "search_input": true
+    },
+    {
+      "name": "Reichelt Product",
+      "path": "/v2/reichelt/product",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "reichelt",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Reichelt Search",
+      "path": "/v2/reichelt/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "reichelt",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Reverb Product",
+      "path": "/v2/reverb/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "reverb",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Reverb Search",
+      "path": "/v2/reverb/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "reverb",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Rexel Product",
+      "path": "/v2/rexel/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "rexel",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Rexel Search",
+      "path": "/v2/rexel/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "rexel",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Rightmove Property",
+      "path": "/v2/rightmove/property",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "rightmove",
+      "category": "Real estate",
+      "search_input": false
+    },
+    {
+      "name": "Rightmove Search",
+      "path": "/v2/rightmove/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "rightmove",
+      "category": "Real estate",
+      "search_input": true
+    },
+    {
+      "name": "RS Online Product",
+      "path": "/v2/rsonline/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "rsonline",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "RS Online Search",
+      "path": "/v2/rsonline/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "rsonline",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "SEEK Job",
+      "path": "/v2/seek/job",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "seek",
+      "category": "Jobs",
+      "search_input": false
+    },
+    {
+      "name": "SEEK Search",
+      "path": "/v2/seek/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "seek",
+      "category": "Jobs",
+      "search_input": true
+    },
+    {
+      "name": "SeLoger Agency",
+      "path": "/v2/seloger/agency",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "seloger",
+      "category": "Real estate",
+      "search_input": false
+    },
+    {
+      "name": "SeLoger Agency Rent",
+      "path": "/v2/seloger/agency/rent",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "seloger",
+      "category": "Real estate",
+      "search_input": false
+    },
+    {
+      "name": "SeLoger Agency Sale",
+      "path": "/v2/seloger/agency/sale",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "seloger",
+      "category": "Real estate",
+      "search_input": false
+    },
+    {
+      "name": "SeLoger Property",
+      "path": "/v2/seloger/property",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "seloger",
+      "category": "Real estate",
+      "search_input": false
+    },
+    {
+      "name": "SeLoger Search",
+      "path": "/v2/seloger/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "seloger",
+      "category": "Real estate",
+      "search_input": true
+    },
+    {
+      "name": "Sephora Product",
+      "path": "/v2/sephora/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "sephora",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Sephora Search",
+      "path": "/v2/sephora/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "sephora",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Shophouzz Product",
+      "path": "/v2/shophouzz/product",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "shophouzz",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Shopify Apps",
+      "path": "/v2/shopify/apps",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "shopify",
+      "category": "Companies and firmographics",
+      "search_input": false
+    },
+    {
+      "name": "Shopify Catalog",
+      "path": "/v2/shopify/catalog",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "required": false
+        }
+      ],
+      "site": "shopify",
+      "category": "Companies and firmographics",
+      "search_input": false
+    },
+    {
+      "name": "Shopify Collections",
+      "path": "/v2/shopify/collections",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "limit",
+          "required": false
+        }
+      ],
+      "site": "shopify",
+      "category": "Companies and firmographics",
+      "search_input": false
+    },
+    {
+      "name": "Shopify Product",
+      "path": "/v2/shopify/product",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "shopify",
+      "category": "Companies and firmographics",
+      "search_input": false
+    },
+    {
+      "name": "SimilarWeb Domain",
+      "path": "/v2/similarweb/domain",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "similarweb",
+      "category": "Companies and firmographics",
+      "search_input": false
+    },
+    {
+      "name": "Similarweb Search",
+      "path": "/v2/similarweb/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "similarweb",
+      "category": "Companies and firmographics",
+      "search_input": true
+    },
+    {
+      "name": "SnapEDA Product",
+      "path": "/v2/snapeda/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "snapeda",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "SnapEDA Search",
+      "path": "/v2/snapeda/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "snapeda",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Starbucks Menu",
+      "path": "/v2/starbucks/menu",
+      "credit_cost": 300,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "store_number",
+          "required": false
+        },
+        {
+          "name": "query",
+          "required": false
+        }
+      ],
+      "site": "starbucks",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Starbucks Product",
+      "path": "/v2/starbucks/product",
+      "credit_cost": 300,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "store_number",
+          "required": false
+        },
+        {
+          "name": "form_code",
+          "required": false
+        }
+      ],
+      "site": "starbucks",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Starbucks Search",
+      "path": "/v2/starbucks/search",
+      "credit_cost": 300,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": false
+        },
+        {
+          "name": "lat",
+          "required": false
+        },
+        {
+          "name": "lng",
+          "required": false
+        },
+        {
+          "name": "place",
+          "required": false
+        },
+        {
+          "name": "features",
+          "required": false
+        }
+      ],
+      "site": "starbucks",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "StockX Product",
+      "path": "/v2/stockx/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "country",
+          "required": false
+        },
+        {
+          "name": "currency",
+          "required": false
+        },
+        {
+          "name": "language",
+          "required": false
+        }
+      ],
+      "site": "stockx",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "StockX Search",
+      "path": "/v2/stockx/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "stockx",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "StockX Trends",
+      "path": "/v2/stockx/trends",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "sort_by",
+          "required": false
+        },
+        {
+          "name": "country",
+          "required": false
+        }
+      ],
+      "site": "stockx",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "StubHub Event",
+      "path": "/v2/stubhub/event",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "stubhub",
+      "category": "Travel, events and food",
+      "search_input": false
+    },
+    {
+      "name": "StubHub Search",
+      "path": "/v2/stubhub/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "stubhub",
+      "category": "Travel, events and food",
+      "search_input": true
+    },
+    {
+      "name": "Target Product",
+      "path": "/v2/target/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "target",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Target Search",
+      "path": "/v2/target/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "target",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "TDLR License",
+      "path": "/v2/tdlr/license",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "tdlr",
+      "category": "Research, news and public data",
+      "search_input": false
+    },
+    {
+      "name": "TDLR License Search",
+      "path": "/v2/tdlr/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": false
+        },
+        {
+          "name": "license_type",
+          "required": false
+        },
+        {
+          "name": "city",
+          "required": false
+        },
+        {
+          "name": "county",
+          "required": false
+        },
+        {
+          "name": "postal_code",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "tdlr",
+      "category": "Research, news and public data",
+      "search_input": true
+    },
+    {
+      "name": "TED Notice",
+      "path": "/v2/ted/notice",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "ted",
+      "category": "Research, news and public data",
+      "search_input": false
+    },
+    {
+      "name": "TED Search",
+      "path": "/v2/ted/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": false
+        },
+        {
+          "name": "notice_type",
+          "required": false
+        },
+        {
+          "name": "country",
+          "required": false
+        },
+        {
+          "name": "place",
+          "required": false
+        },
+        {
+          "name": "cpv",
+          "required": false
+        },
+        {
+          "name": "buyer",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "ted",
+      "category": "Research, news and public data",
+      "search_input": true
+    },
+    {
+      "name": "Thalia Product",
+      "path": "/v2/thalia/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "thalia",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Thalia Search",
+      "path": "/v2/thalia/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "thalia",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "TheFork Restaurant",
+      "path": "/v2/thefork/restaurant",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "thefork",
+      "category": "Travel, events and food",
+      "search_input": false
+    },
+    {
+      "name": "TheFork Search",
+      "path": "/v2/thefork/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "thefork",
+      "category": "Travel, events and food",
+      "search_input": true
+    },
+    {
+      "name": "Thomasnet Company",
+      "path": "/v2/thomasnet/company",
+      "credit_cost": 300,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "thomasnet",
+      "category": "Companies and firmographics",
+      "search_input": false
+    },
+    {
+      "name": "Thomasnet Search",
+      "path": "/v2/thomasnet/search",
+      "credit_cost": 300,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "thomasnet",
+      "category": "Companies and firmographics",
+      "search_input": true
+    },
+    {
+      "name": "Ticketmaster Event",
+      "path": "/v2/ticketmaster/event",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "ticketmaster",
+      "category": "Travel, events and food",
+      "search_input": false
+    },
+    {
+      "name": "Ticketmaster Search",
+      "path": "/v2/ticketmaster/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "ticketmaster",
+      "category": "Travel, events and food",
+      "search_input": true
+    },
+    {
+      "name": "TikTok Top Ads Ad",
+      "path": "/v2/tiktoktopads/ad",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "tiktoktopads",
+      "category": "Ads and marketing intelligence",
+      "search_input": false
+    },
+    {
+      "name": "TikTok Top Ads Search",
+      "path": "/v2/tiktoktopads/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": false
+        },
+        {
+          "name": "keyword",
+          "required": false
+        },
+        {
+          "name": "region",
+          "required": false
+        },
+        {
+          "name": "objective",
+          "required": false
+        },
+        {
+          "name": "period",
+          "required": false
+        },
+        {
+          "name": "order_by",
+          "required": false
+        },
+        {
+          "name": "industry",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "per_page",
+          "required": false
+        }
+      ],
+      "site": "tiktoktopads",
+      "category": "Ads and marketing intelligence",
+      "search_input": true
+    },
+    {
+      "name": "Trade-A-Plane Listing",
+      "path": "/v2/tradeaplane/listing",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "tradeaplane",
+      "category": "Classifieds, vehicles and auctions",
+      "search_input": false
+    },
+    {
+      "name": "Trade-A-Plane Search",
+      "path": "/v2/tradeaplane/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "listing_type",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "tradeaplane",
+      "category": "Classifieds, vehicles and auctions",
+      "search_input": true
+    },
+    {
+      "name": "Trustpilot Company Info",
+      "path": "/v2/trustpilot/company/info",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "trustpilot",
+      "category": "Companies and firmographics",
+      "search_input": false
+    },
+    {
+      "name": "Untappd Beer",
+      "path": "/v2/untappd/beer",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "untappd",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Untappd Search",
+      "path": "/v2/untappd/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "untappd",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Upwork Freelancer",
+      "path": "/v2/upwork/freelancer",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "upwork",
+      "category": "People and social",
+      "search_input": false
+    },
+    {
+      "name": "Upwork Jobs",
+      "path": "/v2/upwork/jobs",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "upwork",
+      "category": "People and social",
+      "search_input": false
+    },
+    {
+      "name": "Upwork Services",
+      "path": "/v2/upwork/services",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "upwork",
+      "category": "People and social",
+      "search_input": false
+    },
+    {
+      "name": "Upwork Services Info",
+      "path": "/v2/upwork/services/info",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "upwork",
+      "category": "People and social",
+      "search_input": false
+    },
+    {
+      "name": "USAspending Award",
+      "path": "/v2/usaspending/award",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "usaspending",
+      "category": "Research, news and public data",
+      "search_input": false
+    },
+    {
+      "name": "USAspending Search",
+      "path": "/v2/usaspending/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "award_type",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "usaspending",
+      "category": "Research, news and public data",
+      "search_input": true
+    },
+    {
+      "name": "Vestiaire Collective Product",
+      "path": "/v2/vestiairecollective/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "vestiairecollective",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Vestiaire Collective Search",
+      "path": "/v2/vestiairecollective/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "vestiairecollective",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Vinted Item",
+      "path": "/v2/vinted/item",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        }
+      ],
+      "site": "vinted",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Vinted Search",
+      "path": "/v2/vinted/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "per_page",
+          "required": false
+        },
+        {
+          "name": "order",
+          "required": false
+        },
+        {
+          "name": "region",
+          "required": false
+        }
+      ],
+      "site": "vinted",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Vinted User Info",
+      "path": "/v2/vinted/user/info",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "vinted",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Viva Real Property",
+      "path": "/v2/vivareal/property",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "vivareal",
+      "category": "Real estate",
+      "search_input": false
+    },
+    {
+      "name": "Viva Real Search",
+      "path": "/v2/vivareal/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "operation",
+          "required": false
+        },
+        {
+          "name": "property_type",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "vivareal",
+      "category": "Real estate",
+      "search_input": true
+    },
+    {
+      "name": "Walmart Product",
+      "path": "/v2/walmart/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "walmart",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Walmart Search",
+      "path": "/v2/walmart/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "walmart",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Walmart Suggest",
+      "path": "/v2/walmart/suggest",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "zipcode",
+          "required": false
+        }
+      ],
+      "site": "walmart",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Website Antibot",
+      "path": "/v2/website/antibot",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "timeout",
+          "required": false
+        }
+      ],
+      "site": "website",
+      "category": "Websites (crawl, render, unlock)",
+      "search_input": false
+    },
+    {
+      "name": "Website Crawler",
+      "path": "/v2/website/crawler",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "allow_redirects",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "website",
+      "category": "Websites (crawl, render, unlock)",
+      "search_input": false
+    },
+    {
+      "name": "Website Email Phone Extractor",
+      "path": "/v2/website/email_phone_extractor",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "country_code",
+          "required": false
+        }
+      ],
+      "site": "website",
+      "category": "Websites (crawl, render, unlock)",
+      "search_input": false
+    },
+    {
+      "name": "Website Rendering",
+      "path": "/v2/website/rendering",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "wait_in_seconds",
+          "required": false
+        },
+        {
+          "name": "wait_for",
+          "required": false
+        },
+        {
+          "name": "block_ads",
+          "required": false
+        },
+        {
+          "name": "timeout",
+          "required": false
+        }
+      ],
+      "site": "website",
+      "category": "Websites (crawl, render, unlock)",
+      "search_input": false
+    },
+    {
+      "name": "Website Screenshot",
+      "path": "/v2/website/screenshot",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "url",
+          "required": true
+        },
+        {
+          "name": "format",
+          "required": false
+        },
+        {
+          "name": "device",
+          "required": false
+        },
+        {
+          "name": "full_page",
+          "required": false
+        },
+        {
+          "name": "full_page_scroll",
+          "required": false
+        },
+        {
+          "name": "full_page_scroll_duration",
+          "required": false
+        },
+        {
+          "name": "viewport_width",
+          "required": false
+        },
+        {
+          "name": "viewport_height",
+          "required": false
+        },
+        {
+          "name": "scale_factor",
+          "required": false
+        },
+        {
+          "name": "image_quality",
+          "required": false
+        },
+        {
+          "name": "selector",
+          "required": false
+        },
+        {
+          "name": "cache",
+          "required": false
+        },
+        {
+          "name": "cache_ttl",
+          "required": false
+        },
+        {
+          "name": "remove_selectors",
+          "required": false
+        },
+        {
+          "name": "remove_cookie_banners",
+          "required": false
+        },
+        {
+          "name": "remove_ads",
+          "required": false
+        },
+        {
+          "name": "block_resources",
+          "required": false
+        },
+        {
+          "name": "block_urls",
+          "required": false
+        },
+        {
+          "name": "delay",
+          "required": false
+        },
+        {
+          "name": "wait_until",
+          "required": false
+        },
+        {
+          "name": "wait_for_selector",
+          "required": false
+        },
+        {
+          "name": "proxy",
+          "required": false
+        },
+        {
+          "name": "s3_secret_key",
+          "required": false
+        },
+        {
+          "name": "s3_access_key_id",
+          "required": false
+        },
+        {
+          "name": "s3_bucket",
+          "required": false
+        },
+        {
+          "name": "s3_object_key",
+          "required": false
+        },
+        {
+          "name": "s3_region",
+          "required": false
+        },
+        {
+          "name": "storage_endpoint",
+          "required": false
+        },
+        {
+          "name": "s3_url",
+          "required": false
+        }
+      ],
+      "site": "website",
+      "category": "Websites (crawl, render, unlock)",
+      "search_input": false
+    },
+    {
+      "name": "Website Technology",
+      "path": "/v2/website/technology",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "mode",
+          "required": false
+        }
+      ],
+      "site": "website",
+      "category": "Websites (crawl, render, unlock)",
+      "search_input": false
+    },
+    {
+      "name": "Website WebUnlocker",
+      "path": "/v2/website/webunlocker",
+      "credit_cost": 300,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "allow_redirects",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "website",
+      "category": "Websites (crawl, render, unlock)",
+      "search_input": false
+    },
+    {
+      "name": "Weibo Post Info",
+      "path": "/v2/weibo/post/info",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "weibo",
+      "category": "People and social",
+      "search_input": false
+    },
+    {
+      "name": "Weibo Search",
+      "path": "/v2/weibo/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "weibo",
+      "category": "People and social",
+      "search_input": true
+    },
+    {
+      "name": "Welcome to the Jungle Company",
+      "path": "/v2/welcometothejungle/company",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "language",
+          "required": false
+        }
+      ],
+      "site": "welcometothejungle",
+      "category": "Companies and firmographics",
+      "search_input": false
+    },
+    {
+      "name": "Welcome to the Jungle Search",
+      "path": "/v2/welcometothejungle/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "language",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "welcometothejungle",
+      "category": "Companies and firmographics",
+      "search_input": true
+    },
+    {
+      "name": "Wellfound Company Info",
+      "path": "/v2/wellfound/company/info",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "wellfound",
+      "category": "Companies and firmographics",
+      "search_input": false
+    },
+    {
+      "name": "X Post Info (twitter)",
+      "path": "/v2/x/post/info",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "x",
+      "category": "People and social",
+      "search_input": false
+    },
+    {
+      "name": "X Profile Info (twitter)",
+      "path": "/v2/x/profile/info",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "x",
+      "category": "People and social",
+      "search_input": false
+    },
+    {
+      "name": "Yahoo Search",
+      "path": "/v2/yahoo/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "gl",
+          "required": false
+        },
+        {
+          "name": "hl",
+          "required": false
+        }
+      ],
+      "site": "yahoo",
+      "category": "Search engines and SERP",
+      "search_input": true
+    },
+    {
+      "name": "Yellowpages Business",
+      "path": "/v2/yellowpages/business",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "yellowpages",
+      "category": "Companies and firmographics",
+      "search_input": false
+    },
+    {
+      "name": "Yellowpages Search",
+      "path": "/v2/yellowpages/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "yellowpages",
+      "category": "Companies and firmographics",
+      "search_input": true
+    },
+    {
+      "name": "Yelp Business",
+      "path": "/v2/yelp/business",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "yelp",
+      "category": "Companies and firmographics",
+      "search_input": false
+    },
+    {
+      "name": "Yelp Reviews",
+      "path": "/v2/yelp/reviews",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "yelp",
+      "category": "Companies and firmographics",
+      "search_input": false
+    },
+    {
+      "name": "Yelp Search",
+      "path": "/v2/yelp/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "yelp",
+      "category": "Companies and firmographics",
+      "search_input": true
+    },
+    {
+      "name": "Zap Imóveis Ad",
+      "path": "/v2/zapimoveis/ad",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "zapimoveis",
+      "category": "Real estate",
+      "search_input": false
+    },
+    {
+      "name": "Zap Imóveis Search",
+      "path": "/v2/zapimoveis/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "operation",
+          "required": false
+        },
+        {
+          "name": "property_type",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "min_price",
+          "required": false
+        },
+        {
+          "name": "max_price",
+          "required": false
+        },
+        {
+          "name": "min_area",
+          "required": false
+        },
+        {
+          "name": "max_area",
+          "required": false
+        },
+        {
+          "name": "min_bedrooms",
+          "required": false
+        },
+        {
+          "name": "min_bathrooms",
+          "required": false
+        },
+        {
+          "name": "min_parking",
+          "required": false
+        }
+      ],
+      "site": "zapimoveis",
+      "category": "Real estate",
+      "search_input": true
+    },
+    {
+      "name": "Zazzle Product",
+      "path": "/v2/zazzle/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "zazzle",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Zazzle Search",
+      "path": "/v2/zazzle/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "zazzle",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Zillow Property",
+      "path": "/v2/zillow/property",
+      "credit_cost": 300,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "zillow",
+      "category": "Real estate",
+      "search_input": false
+    },
+    {
+      "name": "Zillow Search",
+      "path": "/v2/zillow/search",
+      "credit_cost": 300,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "zillow",
+      "category": "Real estate",
+      "search_input": true
+    },
+    {
+      "name": "ZonaProp Property",
+      "path": "/v2/zonaprop/property",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "zonaprop",
+      "category": "Real estate",
+      "search_input": false
+    },
+    {
+      "name": "ZonaProp Search",
+      "path": "/v2/zonaprop/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "operation",
+          "required": false
+        },
+        {
+          "name": "property_type",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        }
+      ],
+      "site": "zonaprop",
+      "category": "Real estate",
+      "search_input": true
+    },
+    {
+      "name": "Zoopla Property",
+      "path": "/v2/zoopla/property",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "zoopla",
+      "category": "Real estate",
+      "search_input": false
+    },
+    {
+      "name": "Zoopla Search",
+      "path": "/v2/zoopla/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        }
+      ],
+      "site": "zoopla",
+      "category": "Real estate",
+      "search_input": true
+    },
+    {
+      "name": "Zooplus Product",
+      "path": "/v2/zooplus/product",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "zooplus",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Zooplus Search",
+      "path": "/v2/zooplus/search",
+      "credit_cost": 100,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "region",
+          "required": false
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "zooplus",
+      "category": "E-commerce and retail",
+      "search_input": true
+    },
+    {
+      "name": "Zoro Product",
+      "path": "/v2/zoro/product",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "zoro",
+      "category": "E-commerce and retail",
+      "search_input": false
+    },
+    {
+      "name": "Zoro Search",
+      "path": "/v2/zoro/search",
+      "credit_cost": 200,
+      "billing_mode": "per_call",
+      "params": [
+        {
+          "name": "query",
+          "required": true
+        },
+        {
+          "name": "page",
+          "required": false
+        },
+        {
+          "name": "return_page_source",
+          "required": false
+        }
+      ],
+      "site": "zoro",
+      "category": "E-commerce and retail",
+      "search_input": true
+    }
+  ]
+}

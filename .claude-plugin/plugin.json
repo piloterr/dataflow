@@ -1,0 +1,24 @@
+{
+  "name": "piloterr-dataflow",
+  "version": "1.0.0",
+  "description": "Piloterr Dataflow: run any Piloterr endpoint on every row of a file, a list, a page or a search, on a schedule, and get told what changed. Skills to build projects, read results and set up monitoring through the Piloterr MCP server.",
+  "author": {
+    "name": "Piloterr",
+    "url": "https://www.piloterr.com"
+  },
+  "homepage": "https://docs.piloterr.com/dataflow",
+  "repository": "https://github.com/piloterr/dataflow",
+  "keywords": [
+    "piloterr",
+    "dataflow",
+    "scraping",
+    "enrichment",
+    "monitoring",
+    "mcp"
+  ],
+  "skills": [
+    "./skills/piloterr-dataflow",
+    "./skills/piloterr-dataflow-monitoring",
+    "./skills/piloterr-dataflow-results"
+  ]
+}

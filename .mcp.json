@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "piloterr": {
+      "type": "http",
+      "url": "https://mcp.piloterr.com/"
+    }
+  }
+}
