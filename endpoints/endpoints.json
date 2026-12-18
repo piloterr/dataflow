@@ -2424,8 +2424,8 @@
     {
       "name": "Chewy Products Finder",
       "path": "/v2/finder/chewy-products",
-      "credit_cost": null,
-      "billing_mode": null,
+      "credit_cost": 0,
+      "billing_mode": "per_call",
       "params": [
         {
           "name": "search",
@@ -2475,8 +2475,8 @@
     {
       "name": "Eleclerc Stores Finder",
       "path": "/v2/finder/eleclerc-stores",
-      "credit_cost": null,
-      "billing_mode": null,
+      "credit_cost": 0,
+      "billing_mode": "per_call",
       "params": [
         {
           "name": "query",
@@ -2490,8 +2490,8 @@
     {
       "name": "Google Countries Finder",
       "path": "/v2/finder/google-countries",
-      "credit_cost": null,
-      "billing_mode": null,
+      "credit_cost": 0,
+      "billing_mode": "per_call",
       "params": [
         {
           "name": "query",
@@ -2505,8 +2505,8 @@
     {
       "name": "Google Languages Finder",
       "path": "/v2/finder/google-languages",
-      "credit_cost": null,
-      "billing_mode": null,
+      "credit_cost": 0,
+      "billing_mode": "per_call",
       "params": [
         {
           "name": "query",
@@ -2520,8 +2520,8 @@
     {
       "name": "Google Locations Finder",
       "path": "/v2/finder/google-locations",
-      "credit_cost": null,
-      "billing_mode": null,
+      "credit_cost": 0,
+      "billing_mode": "per_call",
       "params": [
         {
           "name": "query",
@@ -2535,8 +2535,8 @@
     {
       "name": "Leroy Merlin Products Finder",
       "path": "/v2/finder/leroymerlin-products",
-      "credit_cost": null,
-      "billing_mode": null,
+      "credit_cost": 0,
+      "billing_mode": "per_call",
       "params": [
         {
           "name": "search",
@@ -2586,8 +2586,8 @@
     {
       "name": "Leroy Merlin Stores Finder",
       "path": "/v2/finder/leroymerlin-stores",
-      "credit_cost": null,
-      "billing_mode": null,
+      "credit_cost": 0,
+      "billing_mode": "per_call",
       "params": [
         {
           "name": "query",
@@ -2601,8 +2601,8 @@
     {
       "name": "LinkedIn Industries Finder",
       "path": "/v2/finder/linkedin-industries",
-      "credit_cost": null,
-      "billing_mode": null,
+      "credit_cost": 0,
+      "billing_mode": "per_call",
       "params": [
         {
           "name": "query",
@@ -2616,8 +2616,8 @@
     {
       "name": "Mr.Bricolage Stores Finder",
       "path": "/v2/finder/mrbricolage-stores",
-      "credit_cost": null,
-      "billing_mode": null,
+      "credit_cost": 0,
+      "billing_mode": "per_call",
       "params": [
         {
           "name": "query",

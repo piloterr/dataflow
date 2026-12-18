@@ -479,12 +479,12 @@ A Dataflow project calls **one** of them once per row of its input.
 
 | Site | Endpoint | Path | Credits / row | Required |
 |---|---|---|---|---|
-| finder | Chewy Products Finder | `/v2/finder/chewy-products` | ? | — |
-| finder | Eleclerc Stores Finder | `/v2/finder/eleclerc-stores` | ? | `query` |
-| finder | Google Countries Finder | `/v2/finder/google-countries` | ? | `query` |
-| finder | Google Languages Finder | `/v2/finder/google-languages` | ? | `query` |
-| finder | Google Locations Finder | `/v2/finder/google-locations` | ? | `query` |
-| finder | Leroy Merlin Products Finder | `/v2/finder/leroymerlin-products` | ? | — |
-| finder | Leroy Merlin Stores Finder | `/v2/finder/leroymerlin-stores` | ? | `query` |
-| finder | LinkedIn Industries Finder | `/v2/finder/linkedin-industries` | ? | `query` |
-| finder | Mr.Bricolage Stores Finder | `/v2/finder/mrbricolage-stores` | ? | `query` |
+| finder | Chewy Products Finder | `/v2/finder/chewy-products` | 0 | — |
+| finder | Eleclerc Stores Finder | `/v2/finder/eleclerc-stores` | 0 | `query` |
+| finder | Google Countries Finder | `/v2/finder/google-countries` | 0 | `query` |
+| finder | Google Languages Finder | `/v2/finder/google-languages` | 0 | `query` |
+| finder | Google Locations Finder | `/v2/finder/google-locations` | 0 | `query` |
+| finder | Leroy Merlin Products Finder | `/v2/finder/leroymerlin-products` | 0 | — |
+| finder | Leroy Merlin Stores Finder | `/v2/finder/leroymerlin-stores` | 0 | `query` |
+| finder | LinkedIn Industries Finder | `/v2/finder/linkedin-industries` | 0 | `query` |
+| finder | Mr.Bricolage Stores Finder | `/v2/finder/mrbricolage-stores` | 0 | `query` |

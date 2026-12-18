@@ -103,6 +103,8 @@ def from_openapi(path: Path) -> list[dict]:
         if m:
             cost = int(m.group(1).replace(",", ""))
             billing = {"call": "per_call", "result": "per_row", "row": "per_row", "gb": "per_gb"}[m.group(2).lower()]
+        elif api_path.startswith("/v2/finder/"):
+            cost, billing = 0, "per_call"  # lookup tables are free
         params = [
             {"name": p["name"], "required": bool(p.get("required"))}
             for p in op.get("parameters", [])
