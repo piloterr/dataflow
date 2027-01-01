@@ -2,7 +2,7 @@
   "openapi": "3.1.0",
   "info": {
     "title": "Piloterr Dataflow API",
-    "version": "0.1.0",
+    "version": "5.20.1156",
     "description": "Run any Piloterr endpoint over a list of inputs, once or on a schedule."
   },
   "servers": [
@@ -3833,6 +3833,64 @@
           }
         }
       },
+      "ProjectsArchived": {
+        "type": "object",
+        "properties": {
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "name": {
+                  "type": "string"
+                },
+                "archived_at": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "id",
+                "name",
+                "archived_at"
+              ]
+            }
+          },
+          "project_count": {
+            "type": "integer",
+            "description": "How many of the workspace's projects are not archived"
+          },
+          "max_projects": {
+            "type": "integer",
+            "description": "The most projects the workspace may have, archived ones aside"
+          }
+        },
+        "required": [
+          "items",
+          "project_count",
+          "max_projects"
+        ]
+      },
+      "ProjectsArchive": {
+        "type": "object",
+        "properties": {
+          "project_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "minItems": 1,
+            "maxItems": 100,
+            "description": "The projects to archive (`GET /v1/projects`), at most 100; an id sent twice counts once"
+          }
+        },
+        "required": [
+          "project_ids"
+        ]
+      },
       "ApiKeyChoice": {
         "type": "object",
         "properties": {
@@ -7112,39 +7170,48 @@
                 "enum": [
                   true
                 ],
-                "default": true
+                "default": true,
+                "description": "The table of rows: always on"
               },
               "search": {
                 "type": "boolean",
-                "default": true
+                "default": true,
+                "description": "Visitors may search, filter and sort, on the visible columns only"
               },
               "failed_rows": {
                 "type": "boolean",
-                "default": false
+                "default": false,
+                "description": "Also show the rows that failed; off: only the rows that succeeded"
               },
               "errors": {
                 "type": "boolean",
-                "default": false
+                "default": false,
+                "description": "Show the failed rows' error messages: needs `failed_rows`"
               },
               "input": {
                 "type": "boolean",
-                "default": false
+                "default": false,
+                "description": "Show each row's input parameters: may hold internal or personal data"
               },
               "charts": {
                 "type": "boolean",
-                "default": true
+                "default": true,
+                "description": "Show the key figures and charts of `widgets`"
               },
               "images": {
                 "type": "boolean",
-                "default": false
+                "default": false,
+                "description": "Show images, through Piloterr's proxy; off: their URL as text"
               },
               "history": {
                 "type": "boolean",
-                "default": false
+                "default": false,
+                "description": "Show the evolution across the project's runs: only on a share of the latest run (no `run_id`)"
               },
               "download": {
                 "type": "boolean",
-                "default": false
+                "default": false,
+                "description": "Visitors may download the visible columns (CSV, XLSX, JSON): needs `download_max_rows`"
               },
               "download_max_rows": {
                 "anyOf": [
@@ -7169,15 +7236,18 @@
                   {
                     "type": "null"
                   }
-                ]
+                ],
+                "description": "Rows per downloaded file: 1000, 10000, 100000, or null for the whole run. Required with `download`"
               },
               "run_date": {
                 "type": "boolean",
-                "default": true
+                "default": true,
+                "description": "Show when the run finished"
               },
               "project_name": {
                 "type": "boolean",
-                "default": false
+                "default": false,
+                "description": "Show the project's name"
               }
             },
             "additionalProperties": false
@@ -7190,12 +7260,14 @@
                 "key": {
                   "type": "string",
                   "minLength": 1,
-                  "maxLength": 300
+                  "maxLength": 300,
+                  "description": "A field of the results, as `GET /v1/runs/{id}/fields` lists it: a dotted path such as `store.name` or `organic_results.0.title`. Not `_status`, `_error` nor `input.…`: those have their own permissions"
                 },
                 "label": {
                   "type": "string",
                   "minLength": 1,
-                  "maxLength": 100
+                  "maxLength": 100,
+                  "description": "The header visitors see; left out: the key"
                 },
                 "kind": {
                   "type": "string",
@@ -7213,23 +7285,27 @@
                     "email",
                     "image",
                     "json"
-                  ]
+                  ],
+                  "description": "How its values are shown, sorted and filtered; left out: guessed from the values, and then no option below is accepted"
                 },
                 "decimals": {
                   "type": "integer",
                   "minimum": 0,
-                  "maximum": 6
+                  "maximum": 6,
+                  "description": "Digits after the decimal point: `number`, `percent` and `currency` only"
                 },
                 "currency": {
                   "type": "string",
-                  "pattern": "^[A-Z]{3}$"
+                  "pattern": "^[A-Z]{3}$",
+                  "description": "An ISO 4217 code such as `EUR`: required by the kind `currency`, refused elsewhere"
                 },
                 "percent_scale": {
                   "type": "string",
                   "enum": [
                     "ratio",
                     "points"
-                  ]
+                  ],
+                  "description": "`percent` only: `ratio` (0.125 reads 12.5 %, the default) or `points` (12.5 reads 12.5 %)"
                 },
                 "image_size": {
                   "type": "string",
@@ -7237,7 +7313,8 @@
                     "sm",
                     "md",
                     "lg"
-                  ]
+                  ],
+                  "description": "`image` only: thumbnails of 40 (`sm`, the default), 64 (`md`) or 96 (`lg`) pixels. They need the `images` permission"
                 }
               },
               "required": [
@@ -7256,12 +7333,14 @@
                   "properties": {
                     "id": {
                       "type": "string",
-                      "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$"
+                      "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$",
+                      "description": "Your name for it, unique among the share's key figures and charts: lowercase letters, digits, `-` and `_`"
                     },
                     "label": {
                       "type": "string",
                       "minLength": 1,
-                      "maxLength": 100
+                      "maxLength": 100,
+                      "description": "Its title on the page"
                     },
                     "stat": {
                       "type": "string",
@@ -7272,12 +7351,14 @@
                         "avg",
                         "min",
                         "max"
-                      ]
+                      ],
+                      "description": "`rows` counts the rows; `success_rate` needs the `failed_rows` permission; `sum` and `avg` need a number column, `min` and `max` a number or a year"
                     },
                     "column": {
                       "type": "string",
                       "minLength": 1,
-                      "maxLength": 300
+                      "maxLength": 300,
+                      "description": "The `key` of a visible column: required by `sum`, `avg`, `min` and `max`, refused by `rows` and `success_rate`"
                     }
                   },
                   "required": [
@@ -7287,7 +7368,8 @@
                   "additionalProperties": false
                 },
                 "maxItems": 8,
-                "default": []
+                "default": [],
+                "description": "Key figures above the table, 8 at most"
               },
               "charts": {
                 "type": "array",
@@ -7298,23 +7380,27 @@
                       "properties": {
                         "id": {
                           "type": "string",
-                          "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$"
+                          "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$",
+                          "description": "Your name for it, unique among the share's key figures and charts: lowercase letters, digits, `-` and `_`"
                         },
                         "label": {
                           "type": "string",
                           "minLength": 1,
-                          "maxLength": 100
+                          "maxLength": 100,
+                          "description": "Its title on the page"
                         },
                         "column": {
                           "type": "string",
                           "minLength": 1,
-                          "maxLength": 300
+                          "maxLength": 300,
+                          "description": "The `key` of a visible column"
                         },
                         "type": {
                           "type": "string",
                           "enum": [
                             "bar"
-                          ]
+                          ],
+                          "description": "How the column's values split: the top 10, the rest together"
                         }
                       },
                       "required": [
@@ -7329,23 +7415,27 @@
                       "properties": {
                         "id": {
                           "type": "string",
-                          "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$"
+                          "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$",
+                          "description": "Your name for it, unique among the share's key figures and charts: lowercase letters, digits, `-` and `_`"
                         },
                         "label": {
                           "type": "string",
                           "minLength": 1,
-                          "maxLength": 100
+                          "maxLength": 100,
+                          "description": "Its title on the page"
                         },
                         "column": {
                           "type": "string",
                           "minLength": 1,
-                          "maxLength": 300
+                          "maxLength": 300,
+                          "description": "The `key` of a visible column"
                         },
                         "type": {
                           "type": "string",
                           "enum": [
                             "pie"
-                          ]
+                          ],
+                          "description": "How the column's values split: the top 10, the rest together"
                         }
                       },
                       "required": [
@@ -7360,28 +7450,33 @@
                       "properties": {
                         "id": {
                           "type": "string",
-                          "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$"
+                          "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$",
+                          "description": "Your name for it, unique among the share's key figures and charts: lowercase letters, digits, `-` and `_`"
                         },
                         "label": {
                           "type": "string",
                           "minLength": 1,
-                          "maxLength": 100
+                          "maxLength": 100,
+                          "description": "Its title on the page"
                         },
                         "column": {
                           "type": "string",
                           "minLength": 1,
-                          "maxLength": 300
+                          "maxLength": 300,
+                          "description": "The `key` of a visible column"
                         },
                         "type": {
                           "type": "string",
                           "enum": [
                             "histogram"
-                          ]
+                          ],
+                          "description": "A number column's values in equal ranges"
                         },
                         "buckets": {
                           "type": "integer",
                           "minimum": 2,
-                          "maximum": 50
+                          "maximum": 50,
+                          "description": "How many ranges; left out: 10"
                         }
                       },
                       "required": [
@@ -7396,23 +7491,27 @@
                       "properties": {
                         "id": {
                           "type": "string",
-                          "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$"
+                          "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$",
+                          "description": "Your name for it, unique among the share's key figures and charts: lowercase letters, digits, `-` and `_`"
                         },
                         "label": {
                           "type": "string",
                           "minLength": 1,
-                          "maxLength": 100
+                          "maxLength": 100,
+                          "description": "Its title on the page"
                         },
                         "column": {
                           "type": "string",
                           "minLength": 1,
-                          "maxLength": 300
+                          "maxLength": 300,
+                          "description": "The `key` of a visible column"
                         },
                         "type": {
                           "type": "string",
                           "enum": [
                             "line"
-                          ]
+                          ],
+                          "description": "A number column's figure, run after run: needs the `history` permission and a share of the latest run"
                         },
                         "stat": {
                           "type": "string",
@@ -7421,7 +7520,8 @@
                             "avg",
                             "min",
                             "max"
-                          ]
+                          ],
+                          "description": "The figure of each run"
                         }
                       },
                       "required": [
@@ -7435,7 +7535,8 @@
                   ]
                 },
                 "maxItems": 6,
-                "default": []
+                "default": [],
+                "description": "Charts above the table, 6 at most"
               }
             },
             "additionalProperties": false
@@ -7501,7 +7602,8 @@
                 ],
                 "minLength": 1,
                 "maxLength": 60,
-                "default": null
+                "default": null,
+                "description": "The name in the page's header and title; null: none"
               },
               "accent_color": {
                 "type": [
@@ -7509,11 +7611,13 @@
                   "null"
                 ],
                 "pattern": "^#[0-9a-f]{6}$",
-                "default": null
+                "default": null,
+                "description": "The colour of links and buttons, as `#rrggbb`; null: none"
               },
               "show_logo": {
                 "type": "boolean",
-                "default": true
+                "default": true,
+                "description": "Show the workspace's logo, when it has one"
               }
             },
             "additionalProperties": false,
@@ -9868,6 +9972,114 @@
           },
           "409": {
             "description": "`run_in_progress` (`purge=true` only): a run is queued, started, paused, finalizing or cancelling (`error.details.run_id`): cancel it first",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "429": {
+            "description": "`rate_limited`: too many management requests for this key (`error.details.scope: \"key\"`), or for the workspace's keys together (`\"account\"`) (Dataflow's own windows, apart from the plan's API limits); `Retry-After` and `error.details.retry_after` say when to try again",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "x-dataflow-access": "write"
+      }
+    },
+    "/v1/projects/archive": {
+      "post": {
+        "tags": [
+          "Projects"
+        ],
+        "summary": "Archive projects",
+        "description": "Archives up to 100 projects at once, all or none: an unknown id answers 404 and nothing is archived. Archiving removes a project's schedule, and the project is deleted with its runs and results 30 days later. Until then its past runs stay readable until they expire, and `PATCH /v1/projects/{id}` with `archived: false` unarchives it, without its schedule. A run in progress goes on. Projects already archived keep their `archived_at`. Archived projects no longer count in `max_projects`.",
+        "security": [
+          {
+            "ApiKeyAuth": []
+          }
+        ],
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ProjectsArchive"
+              },
+              "example": {
+                "project_ids": [
+                  "cm4hz9r2k0003l208f1qd7vtx",
+                  "cm4kqb61p000dl208s5t2hn7a"
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Archived, in the order sent",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProjectsArchived"
+                },
+                "example": {
+                  "items": [
+                    {
+                      "id": "cm4hz9r2k0003l208f1qd7vtx",
+                      "name": "Amazon price tracking",
+                      "archived_at": "2026-11-12T10:00:00.000Z"
+                    },
+                    {
+                      "id": "cm4kqb61p000dl208s5t2hn7a",
+                      "name": "Amazon price tracking (FR)",
+                      "archived_at": "2026-11-12T10:00:00.000Z"
+                    }
+                  ],
+                  "project_count": 12,
+                  "max_projects": 500
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "`missing_api_key` (no X-Api-Key header), `invalid_api_key`, `inactive_api_key` or `expired_api_key`; `invalid_actor` (the dashboard's own calls only: an `X-Dataflow-Actor` that is not validly signed)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "`account_deactivated`, `account_pending_approval`, `ip_blocked` (too many invalid keys from this IP), or `api_key_scope`: the key's Dataflow access (`none`, `read`, `write`, `admin`, set per key in the dashboard) is below the route's, or a `development` key asked for what sends data out of the workspace or erases it: destinations, cloud storage, deliveries, shares, download links or `purge=true` (`error.details.required`, `error.details.access`, and `error.details.category: \"development\"`)",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "`project_not_found`: some ids are no project of this workspace (`error.details.project_ids`); nothing was archived",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "`validation_failed`: the body or query does not fit the schema (`error.details` lists the fields); no project id, or more than 100",
             "content": {
               "application/json": {
                 "schema": {
@@ -18662,7 +18874,7 @@
           "Shares"
         ],
         "summary": "Share results",
-        "description": "A read-only page of the project's results for people without an account: one run (`run_id`), or always the latest finished one. 30 days at most (`expires_at`), extendable; a password of 10 characters at least, sent another way than the link. In privacy mode, `acknowledge_privacy_mode: true` is required. The answer holds the full link, which `GET /v1/shares/{id}/link` shows again.",
+        "description": "A read-only page of the project's results for people without an account: one run (`run_id`), or always the latest finished one. 30 days at most (`expires_at`), extendable; a password of 10 characters at least, sent another way than the link. In privacy mode, `acknowledge_privacy_mode: true` is required. The answer holds the full link, which `GET /v1/shares/{id}/link` shows again: anyone who has it sees the page.",
         "security": [
           {
             "ApiKeyAuth": []
@@ -18680,6 +18892,18 @@
             "description": "The project's id",
             "name": "id",
             "in": "path"
+          },
+          {
+            "schema": {
+              "type": "string",
+              "pattern": "^[\\x20-\\x7e]{1,255}$",
+              "description": "Any unique string of yours (a UUID), so that sending the request again does not create it twice: for 1 h, the same request with the same key answers the first answer again, with the header `Idempotent-Replayed: true`. A key belongs to the API key that sent it (and to the member, in the dashboard), per method and path: on another path it is another key. Sent again on the same path with another body or query string, it is refused (422 `idempotency_key_reused`); while the first request still runs, 409 `idempotency_key_in_progress`. Answers 5xx, 409 and 429 are not kept: the same key can be sent again.",
+              "example": "8f14e45f-ceea-467f-a8c1-6e3b0b4a3f21"
+            },
+            "required": false,
+            "description": "Any unique string of yours (a UUID), so that sending the request again does not create it twice: for 1 h, the same request with the same key answers the first answer again, with the header `Idempotent-Replayed: true`. A key belongs to the API key that sent it (and to the member, in the dashboard), per method and path: on another path it is another key. Sent again on the same path with another body or query string, it is refused (422 `idempotency_key_reused`); while the first request still runs, 409 `idempotency_key_in_progress`. Answers 5xx, 409 and 429 are not kept: the same key can be sent again.",
+            "name": "Idempotency-Key",
+            "in": "header"
           }
         ],
         "requestBody": {
@@ -18695,31 +18919,16 @@
                       "null"
                     ],
                     "minLength": 1,
-                    "maxLength": 64
-                  },
-                  "title": {
-                    "type": "string",
-                    "minLength": 1,
-                    "maxLength": 120
+                    "maxLength": 64,
+                    "description": "A finished run, to always show that one; null or left out: the project's latest finished run, whichever it is when the page opens"
                   },
                   "description": {
                     "type": [
                       "string",
                       "null"
                     ],
-                    "maxLength": 1000
-                  },
-                  "expires_at": {
-                    "type": "string",
-                    "format": "date-time"
-                  },
-                  "password": {
-                    "type": [
-                      "string",
-                      "null"
-                    ],
-                    "minLength": 10,
-                    "maxLength": 256
+                    "maxLength": 1000,
+                    "description": "A text under the title"
                   },
                   "permissions": {
                     "type": "object",
@@ -18729,39 +18938,48 @@
                         "enum": [
                           true
                         ],
-                        "default": true
+                        "default": true,
+                        "description": "The table of rows: always on"
                       },
                       "search": {
                         "type": "boolean",
-                        "default": true
+                        "default": true,
+                        "description": "Visitors may search, filter and sort, on the visible columns only"
                       },
                       "failed_rows": {
                         "type": "boolean",
-                        "default": false
+                        "default": false,
+                        "description": "Also show the rows that failed; off: only the rows that succeeded"
                       },
                       "errors": {
                         "type": "boolean",
-                        "default": false
+                        "default": false,
+                        "description": "Show the failed rows' error messages: needs `failed_rows`"
                       },
                       "input": {
                         "type": "boolean",
-                        "default": false
+                        "default": false,
+                        "description": "Show each row's input parameters: may hold internal or personal data"
                       },
                       "charts": {
                         "type": "boolean",
-                        "default": true
+                        "default": true,
+                        "description": "Show the key figures and charts of `widgets`"
                       },
                       "images": {
                         "type": "boolean",
-                        "default": false
+                        "default": false,
+                        "description": "Show images, through Piloterr's proxy; off: their URL as text"
                       },
                       "history": {
                         "type": "boolean",
-                        "default": false
+                        "default": false,
+                        "description": "Show the evolution across the project's runs: only on a share of the latest run (no `run_id`)"
                       },
                       "download": {
                         "type": "boolean",
-                        "default": false
+                        "default": false,
+                        "description": "Visitors may download the visible columns (CSV, XLSX, JSON): needs `download_max_rows`"
                       },
                       "download_max_rows": {
                         "anyOf": [
@@ -18786,19 +19004,23 @@
                           {
                             "type": "null"
                           }
-                        ]
+                        ],
+                        "description": "Rows per downloaded file: 1000, 10000, 100000, or null for the whole run. Required with `download`"
                       },
                       "run_date": {
                         "type": "boolean",
-                        "default": true
+                        "default": true,
+                        "description": "Show when the run finished"
                       },
                       "project_name": {
                         "type": "boolean",
-                        "default": false
+                        "default": false,
+                        "description": "Show the project's name"
                       }
                     },
                     "default": {},
-                    "additionalProperties": false
+                    "additionalProperties": false,
+                    "description": "What visitors see and may do; each one left out keeps its default"
                   },
                   "columns": {
                     "type": "array",
@@ -18808,12 +19030,14 @@
                         "key": {
                           "type": "string",
                           "minLength": 1,
-                          "maxLength": 300
+                          "maxLength": 300,
+                          "description": "A field of the results, as `GET /v1/runs/{id}/fields` lists it: a dotted path such as `store.name` or `organic_results.0.title`. Not `_status`, `_error` nor `input.…`: those have their own permissions"
                         },
                         "label": {
                           "type": "string",
                           "minLength": 1,
-                          "maxLength": 100
+                          "maxLength": 100,
+                          "description": "The header visitors see; left out: the key"
                         },
                         "kind": {
                           "type": "string",
@@ -18831,23 +19055,27 @@
                             "email",
                             "image",
                             "json"
-                          ]
+                          ],
+                          "description": "How its values are shown, sorted and filtered; left out: guessed from the values, and then no option below is accepted"
                         },
                         "decimals": {
                           "type": "integer",
                           "minimum": 0,
-                          "maximum": 6
+                          "maximum": 6,
+                          "description": "Digits after the decimal point: `number`, `percent` and `currency` only"
                         },
                         "currency": {
                           "type": "string",
-                          "pattern": "^[A-Z]{3}$"
+                          "pattern": "^[A-Z]{3}$",
+                          "description": "An ISO 4217 code such as `EUR`: required by the kind `currency`, refused elsewhere"
                         },
                         "percent_scale": {
                           "type": "string",
                           "enum": [
                             "ratio",
                             "points"
-                          ]
+                          ],
+                          "description": "`percent` only: `ratio` (0.125 reads 12.5 %, the default) or `points` (12.5 reads 12.5 %)"
                         },
                         "image_size": {
                           "type": "string",
@@ -18855,7 +19083,8 @@
                             "sm",
                             "md",
                             "lg"
-                          ]
+                          ],
+                          "description": "`image` only: thumbnails of 40 (`sm`, the default), 64 (`md`) or 96 (`lg`) pixels. They need the `images` permission"
                         }
                       },
                       "required": [
@@ -18864,7 +19093,8 @@
                       "additionalProperties": false
                     },
                     "minItems": 1,
-                    "maxItems": 30
+                    "maxItems": 30,
+                    "description": "The only columns visitors see, in this order, 30 at most"
                   },
                   "widgets": {
                     "type": "object",
@@ -18876,12 +19106,14 @@
                           "properties": {
                             "id": {
                               "type": "string",
-                              "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$"
+                              "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$",
+                              "description": "Your name for it, unique among the share's key figures and charts: lowercase letters, digits, `-` and `_`"
                             },
                             "label": {
                               "type": "string",
                               "minLength": 1,
-                              "maxLength": 100
+                              "maxLength": 100,
+                              "description": "Its title on the page"
                             },
                             "stat": {
                               "type": "string",
@@ -18892,12 +19124,14 @@
                                 "avg",
                                 "min",
                                 "max"
-                              ]
+                              ],
+                              "description": "`rows` counts the rows; `success_rate` needs the `failed_rows` permission; `sum` and `avg` need a number column, `min` and `max` a number or a year"
                             },
                             "column": {
                               "type": "string",
                               "minLength": 1,
-                              "maxLength": 300
+                              "maxLength": 300,
+                              "description": "The `key` of a visible column: required by `sum`, `avg`, `min` and `max`, refused by `rows` and `success_rate`"
                             }
                           },
                           "required": [
@@ -18907,7 +19141,8 @@
                           "additionalProperties": false
                         },
                         "maxItems": 8,
-                        "default": []
+                        "default": [],
+                        "description": "Key figures above the table, 8 at most"
                       },
                       "charts": {
                         "type": "array",
@@ -18918,23 +19153,27 @@
                               "properties": {
                                 "id": {
                                   "type": "string",
-                                  "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$"
+                                  "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$",
+                                  "description": "Your name for it, unique among the share's key figures and charts: lowercase letters, digits, `-` and `_`"
                                 },
                                 "label": {
                                   "type": "string",
                                   "minLength": 1,
-                                  "maxLength": 100
+                                  "maxLength": 100,
+                                  "description": "Its title on the page"
                                 },
                                 "column": {
                                   "type": "string",
                                   "minLength": 1,
-                                  "maxLength": 300
+                                  "maxLength": 300,
+                                  "description": "The `key` of a visible column"
                                 },
                                 "type": {
                                   "type": "string",
                                   "enum": [
                                     "bar"
-                                  ]
+                                  ],
+                                  "description": "How the column's values split: the top 10, the rest together"
                                 }
                               },
                               "required": [
@@ -18949,23 +19188,27 @@
                               "properties": {
                                 "id": {
                                   "type": "string",
-                                  "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$"
+                                  "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$",
+                                  "description": "Your name for it, unique among the share's key figures and charts: lowercase letters, digits, `-` and `_`"
                                 },
                                 "label": {
                                   "type": "string",
                                   "minLength": 1,
-                                  "maxLength": 100
+                                  "maxLength": 100,
+                                  "description": "Its title on the page"
                                 },
                                 "column": {
                                   "type": "string",
                                   "minLength": 1,
-                                  "maxLength": 300
+                                  "maxLength": 300,
+                                  "description": "The `key` of a visible column"
                                 },
                                 "type": {
                                   "type": "string",
                                   "enum": [
                                     "pie"
-                                  ]
+                                  ],
+                                  "description": "How the column's values split: the top 10, the rest together"
                                 }
                               },
                               "required": [
@@ -18980,28 +19223,33 @@
                               "properties": {
                                 "id": {
                                   "type": "string",
-                                  "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$"
+                                  "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$",
+                                  "description": "Your name for it, unique among the share's key figures and charts: lowercase letters, digits, `-` and `_`"
                                 },
                                 "label": {
                                   "type": "string",
                                   "minLength": 1,
-                                  "maxLength": 100
+                                  "maxLength": 100,
+                                  "description": "Its title on the page"
                                 },
                                 "column": {
                                   "type": "string",
                                   "minLength": 1,
-                                  "maxLength": 300
+                                  "maxLength": 300,
+                                  "description": "The `key` of a visible column"
                                 },
                                 "type": {
                                   "type": "string",
                                   "enum": [
                                     "histogram"
-                                  ]
+                                  ],
+                                  "description": "A number column's values in equal ranges"
                                 },
                                 "buckets": {
                                   "type": "integer",
                                   "minimum": 2,
-                                  "maximum": 50
+                                  "maximum": 50,
+                                  "description": "How many ranges; left out: 10"
                                 }
                               },
                               "required": [
@@ -19016,23 +19264,27 @@
                               "properties": {
                                 "id": {
                                   "type": "string",
-                                  "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$"
+                                  "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$",
+                                  "description": "Your name for it, unique among the share's key figures and charts: lowercase letters, digits, `-` and `_`"
                                 },
                                 "label": {
                                   "type": "string",
                                   "minLength": 1,
-                                  "maxLength": 100
+                                  "maxLength": 100,
+                                  "description": "Its title on the page"
                                 },
                                 "column": {
                                   "type": "string",
                                   "minLength": 1,
-                                  "maxLength": 300
+                                  "maxLength": 300,
+                                  "description": "The `key` of a visible column"
                                 },
                                 "type": {
                                   "type": "string",
                                   "enum": [
                                     "line"
-                                  ]
+                                  ],
+                                  "description": "A number column's figure, run after run: needs the `history` permission and a share of the latest run"
                                 },
                                 "stat": {
                                   "type": "string",
@@ -19041,7 +19293,8 @@
                                     "avg",
                                     "min",
                                     "max"
-                                  ]
+                                  ],
+                                  "description": "The figure of each run"
                                 }
                               },
                               "required": [
@@ -19055,14 +19308,13 @@
                           ]
                         },
                         "maxItems": 6,
-                        "default": []
+                        "default": [],
+                        "description": "Charts above the table, 6 at most"
                       }
                     },
                     "default": {},
-                    "additionalProperties": false
-                  },
-                  "acknowledge_privacy_mode": {
-                    "type": "boolean"
+                    "additionalProperties": false,
+                    "description": "Key figures and charts, on the visible columns; shown with the `charts` permission"
                   },
                   "branding": {
                     "type": [
@@ -19077,7 +19329,8 @@
                         ],
                         "minLength": 1,
                         "maxLength": 60,
-                        "default": null
+                        "default": null,
+                        "description": "The name in the page's header and title; null: none"
                       },
                       "accent_color": {
                         "type": [
@@ -19085,20 +19338,47 @@
                           "null"
                         ],
                         "pattern": "^#[0-9a-f]{6}$",
-                        "default": null
+                        "default": null,
+                        "description": "The colour of links and buttons, as `#rrggbb`; null: none"
                       },
                       "show_logo": {
                         "type": "boolean",
-                        "default": true
+                        "default": true,
+                        "description": "Show the workspace's logo, when it has one"
                       }
                     },
-                    "additionalProperties": false
+                    "additionalProperties": false,
+                    "description": "The share's own name and colour; null or left out: the workspace's branding"
+                  },
+                  "title": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 120,
+                    "description": "The page's title"
+                  },
+                  "expires_at": {
+                    "type": "string",
+                    "format": "date-time",
+                    "description": "When the link stops working, ISO 8601 with its time zone, 30 days from now at most"
+                  },
+                  "password": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "minLength": 10,
+                    "maxLength": 256,
+                    "description": "Asked before the page shows, 10 characters at least. Never answered again: give it to the visitors another way than the link. Null or left out: no password"
+                  },
+                  "acknowledge_privacy_mode": {
+                    "type": "boolean",
+                    "description": "true when the workspace is in privacy mode and its results, which may hold personal data, are shared anyway: refused without it (`privacy_mode_acknowledgement_required`)"
                   }
                 },
                 "required": [
+                  "columns",
                   "title",
-                  "expires_at",
-                  "columns"
+                  "expires_at"
                 ],
                 "additionalProperties": false
               },
@@ -19259,7 +19539,7 @@
             }
           },
           "409": {
-            "description": "`no_finished_run`: the project has no finished run yet; `run_not_finished`: the run is not finished, or is a retry; `shares_limit`: the workspace already has as many working shares (neither revoked nor expired) as it may have, 500 unless Piloterr set another limit (`error.details.max_shares`, `error.details.share_count`): revoke one first",
+            "description": "`no_finished_run`: the project has no finished run yet; `run_not_finished`: the run is not finished, or is a retry; `shares_limit`: the workspace already has as many working shares (neither revoked nor expired) as it may have, 500 unless Piloterr set another limit (`error.details.max_shares`, `error.details.share_count`): revoke one first; `idempotency_key_in_progress`: a request with this `Idempotency-Key` is still being processed; try again shortly",
             "content": {
               "application/json": {
                 "schema": {
@@ -19279,7 +19559,7 @@
             }
           },
           "422": {
-            "description": "`validation_failed`: the body or query does not fit the schema (`error.details` lists the fields); `share_too_long`: more than 30 days; `invalid_expiry`: in the past; `privacy_mode_acknowledgement_required`; `column_not_found`; the consistency rules",
+            "description": "`validation_failed`: the body or query does not fit the schema (`error.details` lists the fields); `share_too_long`: more than 30 days; `invalid_expiry`: in the past; `privacy_mode_acknowledgement_required`; `column_not_found`; the consistency rules; `idempotency_key_reused`: this `Idempotency-Key` was sent with another request (its body or query differ); use a new key",
             "content": {
               "application/json": {
                 "schema": {
@@ -19420,7 +19700,7 @@
           "Shares"
         ],
         "summary": "Preview a share",
-        "description": "What a visitor would see first with this configuration, exactly projected (the page header, the first 50 rows, the key figures and charts), without creating anything, and `run_id`, the run shown. With the `images` permission, a row's `images` are references to the run's images for the API key, read with `GET /v1/runs/{run_id}/images/{ref}` (a visitor's own come with the share page); without it, the image columns' URLs are in the values.",
+        "description": "What a visitor would see first with this configuration, exactly projected (the page header, the first `limit` rows, 50 by default, the key figures and charts), without creating anything, and `run_id`, the run shown. It takes the body of `POST /v1/projects/{id}/shares` as it is, and refuses the expiry a creation would. With the `images` permission, a row's `images` are references to the run's images for the API key, read with `GET /v1/runs/{run_id}/images/{ref}` (a visitor's own come with the share page); without it, the image columns' URLs are in the values.",
         "security": [
           {
             "ApiKeyAuth": []
@@ -19453,19 +19733,16 @@
                       "null"
                     ],
                     "minLength": 1,
-                    "maxLength": 64
-                  },
-                  "title": {
-                    "type": "string",
-                    "minLength": 1,
-                    "maxLength": 120
+                    "maxLength": 64,
+                    "description": "A finished run, to always show that one; null or left out: the project's latest finished run, whichever it is when the page opens"
                   },
                   "description": {
                     "type": [
                       "string",
                       "null"
                     ],
-                    "maxLength": 1000
+                    "maxLength": 1000,
+                    "description": "A text under the title"
                   },
                   "permissions": {
                     "type": "object",
@@ -19475,39 +19752,48 @@
                         "enum": [
                           true
                         ],
-                        "default": true
+                        "default": true,
+                        "description": "The table of rows: always on"
                       },
                       "search": {
                         "type": "boolean",
-                        "default": true
+                        "default": true,
+                        "description": "Visitors may search, filter and sort, on the visible columns only"
                       },
                       "failed_rows": {
                         "type": "boolean",
-                        "default": false
+                        "default": false,
+                        "description": "Also show the rows that failed; off: only the rows that succeeded"
                       },
                       "errors": {
                         "type": "boolean",
-                        "default": false
+                        "default": false,
+                        "description": "Show the failed rows' error messages: needs `failed_rows`"
                       },
                       "input": {
                         "type": "boolean",
-                        "default": false
+                        "default": false,
+                        "description": "Show each row's input parameters: may hold internal or personal data"
                       },
                       "charts": {
                         "type": "boolean",
-                        "default": true
+                        "default": true,
+                        "description": "Show the key figures and charts of `widgets`"
                       },
                       "images": {
                         "type": "boolean",
-                        "default": false
+                        "default": false,
+                        "description": "Show images, through Piloterr's proxy; off: their URL as text"
                       },
                       "history": {
                         "type": "boolean",
-                        "default": false
+                        "default": false,
+                        "description": "Show the evolution across the project's runs: only on a share of the latest run (no `run_id`)"
                       },
                       "download": {
                         "type": "boolean",
-                        "default": false
+                        "default": false,
+                        "description": "Visitors may download the visible columns (CSV, XLSX, JSON): needs `download_max_rows`"
                       },
                       "download_max_rows": {
                         "anyOf": [
@@ -19532,19 +19818,23 @@
                           {
                             "type": "null"
                           }
-                        ]
+                        ],
+                        "description": "Rows per downloaded file: 1000, 10000, 100000, or null for the whole run. Required with `download`"
                       },
                       "run_date": {
                         "type": "boolean",
-                        "default": true
+                        "default": true,
+                        "description": "Show when the run finished"
                       },
                       "project_name": {
                         "type": "boolean",
-                        "default": false
+                        "default": false,
+                        "description": "Show the project's name"
                       }
                     },
                     "default": {},
-                    "additionalProperties": false
+                    "additionalProperties": false,
+                    "description": "What visitors see and may do; each one left out keeps its default"
                   },
                   "columns": {
                     "type": "array",
@@ -19554,12 +19844,14 @@
                         "key": {
                           "type": "string",
                           "minLength": 1,
-                          "maxLength": 300
+                          "maxLength": 300,
+                          "description": "A field of the results, as `GET /v1/runs/{id}/fields` lists it: a dotted path such as `store.name` or `organic_results.0.title`. Not `_status`, `_error` nor `input.…`: those have their own permissions"
                         },
                         "label": {
                           "type": "string",
                           "minLength": 1,
-                          "maxLength": 100
+                          "maxLength": 100,
+                          "description": "The header visitors see; left out: the key"
                         },
                         "kind": {
                           "type": "string",
@@ -19577,23 +19869,27 @@
                             "email",
                             "image",
                             "json"
-                          ]
+                          ],
+                          "description": "How its values are shown, sorted and filtered; left out: guessed from the values, and then no option below is accepted"
                         },
                         "decimals": {
                           "type": "integer",
                           "minimum": 0,
-                          "maximum": 6
+                          "maximum": 6,
+                          "description": "Digits after the decimal point: `number`, `percent` and `currency` only"
                         },
                         "currency": {
                           "type": "string",
-                          "pattern": "^[A-Z]{3}$"
+                          "pattern": "^[A-Z]{3}$",
+                          "description": "An ISO 4217 code such as `EUR`: required by the kind `currency`, refused elsewhere"
                         },
                         "percent_scale": {
                           "type": "string",
                           "enum": [
                             "ratio",
                             "points"
-                          ]
+                          ],
+                          "description": "`percent` only: `ratio` (0.125 reads 12.5 %, the default) or `points` (12.5 reads 12.5 %)"
                         },
                         "image_size": {
                           "type": "string",
@@ -19601,7 +19897,8 @@
                             "sm",
                             "md",
                             "lg"
-                          ]
+                          ],
+                          "description": "`image` only: thumbnails of 40 (`sm`, the default), 64 (`md`) or 96 (`lg`) pixels. They need the `images` permission"
                         }
                       },
                       "required": [
@@ -19610,7 +19907,8 @@
                       "additionalProperties": false
                     },
                     "minItems": 1,
-                    "maxItems": 30
+                    "maxItems": 30,
+                    "description": "The only columns visitors see, in this order, 30 at most"
                   },
                   "widgets": {
                     "type": "object",
@@ -19622,12 +19920,14 @@
                           "properties": {
                             "id": {
                               "type": "string",
-                              "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$"
+                              "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$",
+                              "description": "Your name for it, unique among the share's key figures and charts: lowercase letters, digits, `-` and `_`"
                             },
                             "label": {
                               "type": "string",
                               "minLength": 1,
-                              "maxLength": 100
+                              "maxLength": 100,
+                              "description": "Its title on the page"
                             },
                             "stat": {
                               "type": "string",
@@ -19638,12 +19938,14 @@
                                 "avg",
                                 "min",
                                 "max"
-                              ]
+                              ],
+                              "description": "`rows` counts the rows; `success_rate` needs the `failed_rows` permission; `sum` and `avg` need a number column, `min` and `max` a number or a year"
                             },
                             "column": {
                               "type": "string",
                               "minLength": 1,
-                              "maxLength": 300
+                              "maxLength": 300,
+                              "description": "The `key` of a visible column: required by `sum`, `avg`, `min` and `max`, refused by `rows` and `success_rate`"
                             }
                           },
                           "required": [
@@ -19653,7 +19955,8 @@
                           "additionalProperties": false
                         },
                         "maxItems": 8,
-                        "default": []
+                        "default": [],
+                        "description": "Key figures above the table, 8 at most"
                       },
                       "charts": {
                         "type": "array",
@@ -19664,23 +19967,27 @@
                               "properties": {
                                 "id": {
                                   "type": "string",
-                                  "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$"
+                                  "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$",
+                                  "description": "Your name for it, unique among the share's key figures and charts: lowercase letters, digits, `-` and `_`"
                                 },
                                 "label": {
                                   "type": "string",
                                   "minLength": 1,
-                                  "maxLength": 100
+                                  "maxLength": 100,
+                                  "description": "Its title on the page"
                                 },
                                 "column": {
                                   "type": "string",
                                   "minLength": 1,
-                                  "maxLength": 300
+                                  "maxLength": 300,
+                                  "description": "The `key` of a visible column"
                                 },
                                 "type": {
                                   "type": "string",
                                   "enum": [
                                     "bar"
-                                  ]
+                                  ],
+                                  "description": "How the column's values split: the top 10, the rest together"
                                 }
                               },
                               "required": [
@@ -19695,23 +20002,27 @@
                               "properties": {
                                 "id": {
                                   "type": "string",
-                                  "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$"
+                                  "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$",
+                                  "description": "Your name for it, unique among the share's key figures and charts: lowercase letters, digits, `-` and `_`"
                                 },
                                 "label": {
                                   "type": "string",
                                   "minLength": 1,
-                                  "maxLength": 100
+                                  "maxLength": 100,
+                                  "description": "Its title on the page"
                                 },
                                 "column": {
                                   "type": "string",
                                   "minLength": 1,
-                                  "maxLength": 300
+                                  "maxLength": 300,
+                                  "description": "The `key` of a visible column"
                                 },
                                 "type": {
                                   "type": "string",
                                   "enum": [
                                     "pie"
-                                  ]
+                                  ],
+                                  "description": "How the column's values split: the top 10, the rest together"
                                 }
                               },
                               "required": [
@@ -19726,28 +20037,33 @@
                               "properties": {
                                 "id": {
                                   "type": "string",
-                                  "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$"
+                                  "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$",
+                                  "description": "Your name for it, unique among the share's key figures and charts: lowercase letters, digits, `-` and `_`"
                                 },
                                 "label": {
                                   "type": "string",
                                   "minLength": 1,
-                                  "maxLength": 100
+                                  "maxLength": 100,
+                                  "description": "Its title on the page"
                                 },
                                 "column": {
                                   "type": "string",
                                   "minLength": 1,
-                                  "maxLength": 300
+                                  "maxLength": 300,
+                                  "description": "The `key` of a visible column"
                                 },
                                 "type": {
                                   "type": "string",
                                   "enum": [
                                     "histogram"
-                                  ]
+                                  ],
+                                  "description": "A number column's values in equal ranges"
                                 },
                                 "buckets": {
                                   "type": "integer",
                                   "minimum": 2,
-                                  "maximum": 50
+                                  "maximum": 50,
+                                  "description": "How many ranges; left out: 10"
                                 }
                               },
                               "required": [
@@ -19762,23 +20078,27 @@
                               "properties": {
                                 "id": {
                                   "type": "string",
-                                  "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$"
+                                  "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$",
+                                  "description": "Your name for it, unique among the share's key figures and charts: lowercase letters, digits, `-` and `_`"
                                 },
                                 "label": {
                                   "type": "string",
                                   "minLength": 1,
-                                  "maxLength": 100
+                                  "maxLength": 100,
+                                  "description": "Its title on the page"
                                 },
                                 "column": {
                                   "type": "string",
                                   "minLength": 1,
-                                  "maxLength": 300
+                                  "maxLength": 300,
+                                  "description": "The `key` of a visible column"
                                 },
                                 "type": {
                                   "type": "string",
                                   "enum": [
                                     "line"
-                                  ]
+                                  ],
+                                  "description": "A number column's figure, run after run: needs the `history` permission and a share of the latest run"
                                 },
                                 "stat": {
                                   "type": "string",
@@ -19787,7 +20107,8 @@
                                     "avg",
                                     "min",
                                     "max"
-                                  ]
+                                  ],
+                                  "description": "The figure of each run"
                                 }
                               },
                               "required": [
@@ -19801,11 +20122,13 @@
                           ]
                         },
                         "maxItems": 6,
-                        "default": []
+                        "default": [],
+                        "description": "Charts above the table, 6 at most"
                       }
                     },
                     "default": {},
-                    "additionalProperties": false
+                    "additionalProperties": false,
+                    "description": "Key figures and charts, on the visible columns; shown with the `charts` permission"
                   },
                   "branding": {
                     "type": [
@@ -19820,7 +20143,8 @@
                         ],
                         "minLength": 1,
                         "maxLength": 60,
-                        "default": null
+                        "default": null,
+                        "description": "The name in the page's header and title; null: none"
                       },
                       "accent_color": {
                         "type": [
@@ -19828,14 +20152,48 @@
                           "null"
                         ],
                         "pattern": "^#[0-9a-f]{6}$",
-                        "default": null
+                        "default": null,
+                        "description": "The colour of links and buttons, as `#rrggbb`; null: none"
                       },
                       "show_logo": {
                         "type": "boolean",
-                        "default": true
+                        "default": true,
+                        "description": "Show the workspace's logo, when it has one"
                       }
                     },
-                    "additionalProperties": false
+                    "additionalProperties": false,
+                    "description": "The share's own name and colour; null or left out: the workspace's branding"
+                  },
+                  "title": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 120,
+                    "description": "The page's title; left out: the project's name"
+                  },
+                  "expires_at": {
+                    "type": "string",
+                    "format": "date-time",
+                    "description": "The expiry the share would get, checked as for a creation (30 days from now at most); left out: the latest one possible"
+                  },
+                  "password": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "minLength": 10,
+                    "maxLength": 256,
+                    "description": "Only its length is checked: the preview asks for no password and keeps none"
+                  },
+                  "acknowledge_privacy_mode": {
+                    "type": "boolean",
+                    "description": "Taken as for a creation, without effect here: a preview shares nothing"
+                  },
+                  "limit": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 200,
+                    "default": 50,
+                    "description": "Rows answered, from the first one"
                   }
                 },
                 "required": [
@@ -19938,39 +20296,48 @@
                               "enum": [
                                 true
                               ],
-                              "default": true
+                              "default": true,
+                              "description": "The table of rows: always on"
                             },
                             "search": {
                               "type": "boolean",
-                              "default": true
+                              "default": true,
+                              "description": "Visitors may search, filter and sort, on the visible columns only"
                             },
                             "failed_rows": {
                               "type": "boolean",
-                              "default": false
+                              "default": false,
+                              "description": "Also show the rows that failed; off: only the rows that succeeded"
                             },
                             "errors": {
                               "type": "boolean",
-                              "default": false
+                              "default": false,
+                              "description": "Show the failed rows' error messages: needs `failed_rows`"
                             },
                             "input": {
                               "type": "boolean",
-                              "default": false
+                              "default": false,
+                              "description": "Show each row's input parameters: may hold internal or personal data"
                             },
                             "charts": {
                               "type": "boolean",
-                              "default": true
+                              "default": true,
+                              "description": "Show the key figures and charts of `widgets`"
                             },
                             "images": {
                               "type": "boolean",
-                              "default": false
+                              "default": false,
+                              "description": "Show images, through Piloterr's proxy; off: their URL as text"
                             },
                             "history": {
                               "type": "boolean",
-                              "default": false
+                              "default": false,
+                              "description": "Show the evolution across the project's runs: only on a share of the latest run (no `run_id`)"
                             },
                             "download": {
                               "type": "boolean",
-                              "default": false
+                              "default": false,
+                              "description": "Visitors may download the visible columns (CSV, XLSX, JSON): needs `download_max_rows`"
                             },
                             "download_max_rows": {
                               "anyOf": [
@@ -19999,11 +20366,13 @@
                             },
                             "run_date": {
                               "type": "boolean",
-                              "default": true
+                              "default": true,
+                              "description": "Show when the run finished"
                             },
                             "project_name": {
                               "type": "boolean",
-                              "default": false
+                              "default": false,
+                              "description": "Show the project's name"
                             }
                           },
                           "required": [
@@ -20079,12 +20448,14 @@
                                 "properties": {
                                   "id": {
                                     "type": "string",
-                                    "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$"
+                                    "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$",
+                                    "description": "Your name for it, unique among the share's key figures and charts: lowercase letters, digits, `-` and `_`"
                                   },
                                   "label": {
                                     "type": "string",
                                     "minLength": 1,
-                                    "maxLength": 100
+                                    "maxLength": 100,
+                                    "description": "Its title on the page"
                                   },
                                   "stat": {
                                     "type": "string",
@@ -20095,12 +20466,14 @@
                                       "avg",
                                       "min",
                                       "max"
-                                    ]
+                                    ],
+                                    "description": "`rows` counts the rows; `success_rate` needs the `failed_rows` permission; `sum` and `avg` need a number column, `min` and `max` a number or a year"
                                   },
                                   "column": {
                                     "type": "string",
                                     "minLength": 1,
-                                    "maxLength": 300
+                                    "maxLength": 300,
+                                    "description": "The `key` of a visible column: required by `sum`, `avg`, `min` and `max`, refused by `rows` and `success_rate`"
                                   }
                                 },
                                 "required": [
@@ -20119,23 +20492,27 @@
                                     "properties": {
                                       "id": {
                                         "type": "string",
-                                        "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$"
+                                        "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$",
+                                        "description": "Your name for it, unique among the share's key figures and charts: lowercase letters, digits, `-` and `_`"
                                       },
                                       "label": {
                                         "type": "string",
                                         "minLength": 1,
-                                        "maxLength": 100
+                                        "maxLength": 100,
+                                        "description": "Its title on the page"
                                       },
                                       "column": {
                                         "type": "string",
                                         "minLength": 1,
-                                        "maxLength": 300
+                                        "maxLength": 300,
+                                        "description": "The `key` of a visible column"
                                       },
                                       "type": {
                                         "type": "string",
                                         "enum": [
                                           "bar"
-                                        ]
+                                        ],
+                                        "description": "How the column's values split: the top 10, the rest together"
                                       }
                                     },
                                     "required": [
@@ -20150,23 +20527,27 @@
                                     "properties": {
                                       "id": {
                                         "type": "string",
-                                        "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$"
+                                        "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$",
+                                        "description": "Your name for it, unique among the share's key figures and charts: lowercase letters, digits, `-` and `_`"
                                       },
                                       "label": {
                                         "type": "string",
                                         "minLength": 1,
-                                        "maxLength": 100
+                                        "maxLength": 100,
+                                        "description": "Its title on the page"
                                       },
                                       "column": {
                                         "type": "string",
                                         "minLength": 1,
-                                        "maxLength": 300
+                                        "maxLength": 300,
+                                        "description": "The `key` of a visible column"
                                       },
                                       "type": {
                                         "type": "string",
                                         "enum": [
                                           "pie"
-                                        ]
+                                        ],
+                                        "description": "How the column's values split: the top 10, the rest together"
                                       }
                                     },
                                     "required": [
@@ -20181,28 +20562,33 @@
                                     "properties": {
                                       "id": {
                                         "type": "string",
-                                        "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$"
+                                        "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$",
+                                        "description": "Your name for it, unique among the share's key figures and charts: lowercase letters, digits, `-` and `_`"
                                       },
                                       "label": {
                                         "type": "string",
                                         "minLength": 1,
-                                        "maxLength": 100
+                                        "maxLength": 100,
+                                        "description": "Its title on the page"
                                       },
                                       "column": {
                                         "type": "string",
                                         "minLength": 1,
-                                        "maxLength": 300
+                                        "maxLength": 300,
+                                        "description": "The `key` of a visible column"
                                       },
                                       "type": {
                                         "type": "string",
                                         "enum": [
                                           "histogram"
-                                        ]
+                                        ],
+                                        "description": "A number column's values in equal ranges"
                                       },
                                       "buckets": {
                                         "type": "integer",
                                         "minimum": 2,
-                                        "maximum": 50
+                                        "maximum": 50,
+                                        "description": "How many ranges; left out: 10"
                                       }
                                     },
                                     "required": [
@@ -20217,23 +20603,27 @@
                                     "properties": {
                                       "id": {
                                         "type": "string",
-                                        "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$"
+                                        "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$",
+                                        "description": "Your name for it, unique among the share's key figures and charts: lowercase letters, digits, `-` and `_`"
                                       },
                                       "label": {
                                         "type": "string",
                                         "minLength": 1,
-                                        "maxLength": 100
+                                        "maxLength": 100,
+                                        "description": "Its title on the page"
                                       },
                                       "column": {
                                         "type": "string",
                                         "minLength": 1,
-                                        "maxLength": 300
+                                        "maxLength": 300,
+                                        "description": "The `key` of a visible column"
                                       },
                                       "type": {
                                         "type": "string",
                                         "enum": [
                                           "line"
-                                        ]
+                                        ],
+                                        "description": "A number column's figure, run after run: needs the `history` permission and a share of the latest run"
                                       },
                                       "stat": {
                                         "type": "string",
@@ -20242,7 +20632,8 @@
                                           "avg",
                                           "min",
                                           "max"
-                                        ]
+                                        ],
+                                        "description": "The figure of each run"
                                       }
                                     },
                                     "required": [
@@ -20840,7 +21231,7 @@
             }
           },
           "422": {
-            "description": "`validation_failed`: the body or query does not fit the schema (`error.details` lists the fields); `column_not_found` (`details.columns`): columns in none of the run's rows; the consistency rules (`details[].code`: `errors_need_failed_rows`, `success_rate_needs_failed_rows`, `download_needs_max_rows`, `history_needs_latest`, `widget_column_hidden`, `line_needs_history`…)",
+            "description": "`validation_failed`: the body or query does not fit the schema (`error.details` lists the fields); `share_too_long`: more than 30 days; `invalid_expiry`: in the past; `column_not_found` (`details.columns`): columns in none of the run's rows; the consistency rules (`details[].code`: `errors_need_failed_rows`, `success_rate_needs_failed_rows`, `download_needs_max_rows`, `history_needs_latest`, `widget_column_hidden`, `line_needs_history`…)",
             "content": {
               "application/json": {
                 "schema": {
@@ -21041,7 +21432,7 @@
           "Shares"
         ],
         "summary": "Change a share",
-        "description": "Permissions, columns, key figures and charts, title, description, password, without changing the link: visitors already in see the change within seconds. New `columns` without `widgets` remove the widgets reading a column left out (`removed_widgets`). A new password, or `password: null`, ends the sessions open and unlocks a locked share.",
+        "description": "Permissions, columns, key figures and charts, title, description, password, without changing the link: visitors already in see the change within seconds. Each field sent replaces its whole value: read the share first (`GET /v1/shares/{id}`) and send `permissions`, `columns` or `widgets` complete. New `columns` without `widgets` remove the widgets reading a column left out (`removed_widgets`). A new password, or `password: null`, ends the sessions open and unlocks a locked share.",
         "security": [
           {
             "ApiKeyAuth": []
@@ -21071,14 +21462,16 @@
                   "title": {
                     "type": "string",
                     "minLength": 1,
-                    "maxLength": 120
+                    "maxLength": 120,
+                    "description": "The page's title"
                   },
                   "description": {
                     "type": [
                       "string",
                       "null"
                     ],
-                    "maxLength": 1000
+                    "maxLength": 1000,
+                    "description": "The text under the title; null: none"
                   },
                   "password": {
                     "type": [
@@ -21086,7 +21479,8 @@
                       "null"
                     ],
                     "minLength": 10,
-                    "maxLength": 256
+                    "maxLength": 256,
+                    "description": "Asked before the page shows, 10 characters at least. Never answered again: give it to the visitors another way than the link. null removes it: anyone with the link then sees the page. Either way the sessions open end"
                   },
                   "permissions": {
                     "type": "object",
@@ -21096,39 +21490,48 @@
                         "enum": [
                           true
                         ],
-                        "default": true
+                        "default": true,
+                        "description": "The table of rows: always on"
                       },
                       "search": {
                         "type": "boolean",
-                        "default": true
+                        "default": true,
+                        "description": "Visitors may search, filter and sort, on the visible columns only"
                       },
                       "failed_rows": {
                         "type": "boolean",
-                        "default": false
+                        "default": false,
+                        "description": "Also show the rows that failed; off: only the rows that succeeded"
                       },
                       "errors": {
                         "type": "boolean",
-                        "default": false
+                        "default": false,
+                        "description": "Show the failed rows' error messages: needs `failed_rows`"
                       },
                       "input": {
                         "type": "boolean",
-                        "default": false
+                        "default": false,
+                        "description": "Show each row's input parameters: may hold internal or personal data"
                       },
                       "charts": {
                         "type": "boolean",
-                        "default": true
+                        "default": true,
+                        "description": "Show the key figures and charts of `widgets`"
                       },
                       "images": {
                         "type": "boolean",
-                        "default": false
+                        "default": false,
+                        "description": "Show images, through Piloterr's proxy; off: their URL as text"
                       },
                       "history": {
                         "type": "boolean",
-                        "default": false
+                        "default": false,
+                        "description": "Show the evolution across the project's runs: only on a share of the latest run (no `run_id`)"
                       },
                       "download": {
                         "type": "boolean",
-                        "default": false
+                        "default": false,
+                        "description": "Visitors may download the visible columns (CSV, XLSX, JSON): needs `download_max_rows`"
                       },
                       "download_max_rows": {
                         "anyOf": [
@@ -21153,18 +21556,22 @@
                           {
                             "type": "null"
                           }
-                        ]
+                        ],
+                        "description": "Rows per downloaded file: 1000, 10000, 100000, or null for the whole run. Required with `download`"
                       },
                       "run_date": {
                         "type": "boolean",
-                        "default": true
+                        "default": true,
+                        "description": "Show when the run finished"
                       },
                       "project_name": {
                         "type": "boolean",
-                        "default": false
+                        "default": false,
+                        "description": "Show the project's name"
                       }
                     },
-                    "additionalProperties": false
+                    "additionalProperties": false,
+                    "description": "Replaces every permission: one left out goes back to its default, not to its value today"
                   },
                   "columns": {
                     "type": "array",
@@ -21174,12 +21581,14 @@
                         "key": {
                           "type": "string",
                           "minLength": 1,
-                          "maxLength": 300
+                          "maxLength": 300,
+                          "description": "A field of the results, as `GET /v1/runs/{id}/fields` lists it: a dotted path such as `store.name` or `organic_results.0.title`. Not `_status`, `_error` nor `input.…`: those have their own permissions"
                         },
                         "label": {
                           "type": "string",
                           "minLength": 1,
-                          "maxLength": 100
+                          "maxLength": 100,
+                          "description": "The header visitors see; left out: the key"
                         },
                         "kind": {
                           "type": "string",
@@ -21197,23 +21606,27 @@
                             "email",
                             "image",
                             "json"
-                          ]
+                          ],
+                          "description": "How its values are shown, sorted and filtered; left out: guessed from the values, and then no option below is accepted"
                         },
                         "decimals": {
                           "type": "integer",
                           "minimum": 0,
-                          "maximum": 6
+                          "maximum": 6,
+                          "description": "Digits after the decimal point: `number`, `percent` and `currency` only"
                         },
                         "currency": {
                           "type": "string",
-                          "pattern": "^[A-Z]{3}$"
+                          "pattern": "^[A-Z]{3}$",
+                          "description": "An ISO 4217 code such as `EUR`: required by the kind `currency`, refused elsewhere"
                         },
                         "percent_scale": {
                           "type": "string",
                           "enum": [
                             "ratio",
                             "points"
-                          ]
+                          ],
+                          "description": "`percent` only: `ratio` (0.125 reads 12.5 %, the default) or `points` (12.5 reads 12.5 %)"
                         },
                         "image_size": {
                           "type": "string",
@@ -21221,7 +21634,8 @@
                             "sm",
                             "md",
                             "lg"
-                          ]
+                          ],
+                          "description": "`image` only: thumbnails of 40 (`sm`, the default), 64 (`md`) or 96 (`lg`) pixels. They need the `images` permission"
                         }
                       },
                       "required": [
@@ -21230,7 +21644,8 @@
                       "additionalProperties": false
                     },
                     "minItems": 1,
-                    "maxItems": 30
+                    "maxItems": 30,
+                    "description": "Replaces every column: one left out is no longer shown, nor the widgets that read it"
                   },
                   "widgets": {
                     "type": "object",
@@ -21242,12 +21657,14 @@
                           "properties": {
                             "id": {
                               "type": "string",
-                              "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$"
+                              "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$",
+                              "description": "Your name for it, unique among the share's key figures and charts: lowercase letters, digits, `-` and `_`"
                             },
                             "label": {
                               "type": "string",
                               "minLength": 1,
-                              "maxLength": 100
+                              "maxLength": 100,
+                              "description": "Its title on the page"
                             },
                             "stat": {
                               "type": "string",
@@ -21258,12 +21675,14 @@
                                 "avg",
                                 "min",
                                 "max"
-                              ]
+                              ],
+                              "description": "`rows` counts the rows; `success_rate` needs the `failed_rows` permission; `sum` and `avg` need a number column, `min` and `max` a number or a year"
                             },
                             "column": {
                               "type": "string",
                               "minLength": 1,
-                              "maxLength": 300
+                              "maxLength": 300,
+                              "description": "The `key` of a visible column: required by `sum`, `avg`, `min` and `max`, refused by `rows` and `success_rate`"
                             }
                           },
                           "required": [
@@ -21273,7 +21692,8 @@
                           "additionalProperties": false
                         },
                         "maxItems": 8,
-                        "default": []
+                        "default": [],
+                        "description": "Key figures above the table, 8 at most"
                       },
                       "charts": {
                         "type": "array",
@@ -21284,23 +21704,27 @@
                               "properties": {
                                 "id": {
                                   "type": "string",
-                                  "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$"
+                                  "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$",
+                                  "description": "Your name for it, unique among the share's key figures and charts: lowercase letters, digits, `-` and `_`"
                                 },
                                 "label": {
                                   "type": "string",
                                   "minLength": 1,
-                                  "maxLength": 100
+                                  "maxLength": 100,
+                                  "description": "Its title on the page"
                                 },
                                 "column": {
                                   "type": "string",
                                   "minLength": 1,
-                                  "maxLength": 300
+                                  "maxLength": 300,
+                                  "description": "The `key` of a visible column"
                                 },
                                 "type": {
                                   "type": "string",
                                   "enum": [
                                     "bar"
-                                  ]
+                                  ],
+                                  "description": "How the column's values split: the top 10, the rest together"
                                 }
                               },
                               "required": [
@@ -21315,23 +21739,27 @@
                               "properties": {
                                 "id": {
                                   "type": "string",
-                                  "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$"
+                                  "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$",
+                                  "description": "Your name for it, unique among the share's key figures and charts: lowercase letters, digits, `-` and `_`"
                                 },
                                 "label": {
                                   "type": "string",
                                   "minLength": 1,
-                                  "maxLength": 100
+                                  "maxLength": 100,
+                                  "description": "Its title on the page"
                                 },
                                 "column": {
                                   "type": "string",
                                   "minLength": 1,
-                                  "maxLength": 300
+                                  "maxLength": 300,
+                                  "description": "The `key` of a visible column"
                                 },
                                 "type": {
                                   "type": "string",
                                   "enum": [
                                     "pie"
-                                  ]
+                                  ],
+                                  "description": "How the column's values split: the top 10, the rest together"
                                 }
                               },
                               "required": [
@@ -21346,28 +21774,33 @@
                               "properties": {
                                 "id": {
                                   "type": "string",
-                                  "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$"
+                                  "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$",
+                                  "description": "Your name for it, unique among the share's key figures and charts: lowercase letters, digits, `-` and `_`"
                                 },
                                 "label": {
                                   "type": "string",
                                   "minLength": 1,
-                                  "maxLength": 100
+                                  "maxLength": 100,
+                                  "description": "Its title on the page"
                                 },
                                 "column": {
                                   "type": "string",
                                   "minLength": 1,
-                                  "maxLength": 300
+                                  "maxLength": 300,
+                                  "description": "The `key` of a visible column"
                                 },
                                 "type": {
                                   "type": "string",
                                   "enum": [
                                     "histogram"
-                                  ]
+                                  ],
+                                  "description": "A number column's values in equal ranges"
                                 },
                                 "buckets": {
                                   "type": "integer",
                                   "minimum": 2,
-                                  "maximum": 50
+                                  "maximum": 50,
+                                  "description": "How many ranges; left out: 10"
                                 }
                               },
                               "required": [
@@ -21382,23 +21815,27 @@
                               "properties": {
                                 "id": {
                                   "type": "string",
-                                  "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$"
+                                  "pattern": "^[a-z0-9][a-z0-9_-]{0,39}$",
+                                  "description": "Your name for it, unique among the share's key figures and charts: lowercase letters, digits, `-` and `_`"
                                 },
                                 "label": {
                                   "type": "string",
                                   "minLength": 1,
-                                  "maxLength": 100
+                                  "maxLength": 100,
+                                  "description": "Its title on the page"
                                 },
                                 "column": {
                                   "type": "string",
                                   "minLength": 1,
-                                  "maxLength": 300
+                                  "maxLength": 300,
+                                  "description": "The `key` of a visible column"
                                 },
                                 "type": {
                                   "type": "string",
                                   "enum": [
                                     "line"
-                                  ]
+                                  ],
+                                  "description": "A number column's figure, run after run: needs the `history` permission and a share of the latest run"
                                 },
                                 "stat": {
                                   "type": "string",
@@ -21407,7 +21844,8 @@
                                     "avg",
                                     "min",
                                     "max"
-                                  ]
+                                  ],
+                                  "description": "The figure of each run"
                                 }
                               },
                               "required": [
@@ -21421,10 +21859,12 @@
                           ]
                         },
                         "maxItems": 6,
-                        "default": []
+                        "default": [],
+                        "description": "Charts above the table, 6 at most"
                       }
                     },
-                    "additionalProperties": false
+                    "additionalProperties": false,
+                    "description": "Replaces every key figure and chart: `kpis` or `charts` left out empties it"
                   },
                   "branding": {
                     "type": [
@@ -21439,7 +21879,8 @@
                         ],
                         "minLength": 1,
                         "maxLength": 60,
-                        "default": null
+                        "default": null,
+                        "description": "The name in the page's header and title; null: none"
                       },
                       "accent_color": {
                         "type": [
@@ -21447,14 +21888,17 @@
                           "null"
                         ],
                         "pattern": "^#[0-9a-f]{6}$",
-                        "default": null
+                        "default": null,
+                        "description": "The colour of links and buttons, as `#rrggbb`; null: none"
                       },
                       "show_logo": {
                         "type": "boolean",
-                        "default": true
+                        "default": true,
+                        "description": "Show the workspace's logo, when it has one"
                       }
                     },
-                    "additionalProperties": false
+                    "additionalProperties": false,
+                    "description": "The share's own name and colour, replaced as a whole; null: the workspace's branding again"
                   }
                 },
                 "additionalProperties": false
@@ -22014,7 +22458,8 @@
                 "properties": {
                   "expires_at": {
                     "type": "string",
-                    "format": "date-time"
+                    "format": "date-time",
+                    "description": "The new expiry, ISO 8601 with its time zone, 30 days from now at most"
                   }
                 },
                 "required": [
